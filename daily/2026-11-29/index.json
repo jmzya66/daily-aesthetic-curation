@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-29",
+  "theme": "今日看历史：了解一下作品的创作年代与同时代发生了什么。",
+  "generated_at": "2026-11-29T07:39:44",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "hsg538WrP0Y",
+        "title": "A hexagonal tunnel of mirrors reflecting a distant mountain range under a cloudy sky",
+        "artist": "drmakete lab",
+        "date": "2016-01-13",
+        "style": "摄影",
+        "description": "A hexagonal tunnel of mirrors reflecting a distant mountain range under a cloudy sky",
+        "image_url": "https://images.unsplash.com/photo-1452696193712-6cabf5103b63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTM3OTc4fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1452696193712-6cabf5103b63?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTM3OTc4fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "architecture",
+          "color": "#262626",
+          "location": "Earth",
+          "portfolio_url": "https://unsplash.com/@drmakete",
+          "photo_page_url": "https://unsplash.com/photos/hexagonal-mirror-tunnel-reflecting-mountains-hsg538WrP0Y?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@drmakete?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/hsg538WrP0Y/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTM3OTc4fA",
+          "tags": [],
+          "width": 2000,
+          "height": 1500
+        }
+      },
+      "commentary": "摄影《A hexagonal tunnel of mirrors reflecting a distant mountain range under a cloudy sky》，关键词 architecture、#262",
+      "cid": "img_unsplash:hsg538WrP0Y"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-11-29",
+        "title": "Barnard 68: Dark Molecular Cloud",
+        "artist": "FORS Team , 8.2-meter VLT Antu , ESO",
+        "date": "2026-11-29",
+        "style": "天文",
+        "description": "Explanation: Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=1080&h=1080&fit=clip",
+        "image_url_large": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=1080&h=1080&fit=clip",
+        "local_path": "daily/2026-11-29/nasa_2026-11-29_278d5eb9.jpg",
+        "extra": {
+          "apod_date": "2026-11-29",
+          "explanation_full": "Explanation: Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated place s in the universe. One of the most notable of these dark absorption nebulae is a cloud toward the constellation of the Snake Carrier ( Ophiuchus ) known as Barnard 68 , pictured here . That no stars are visible in the center indicates that Barnard 68 is relatively nearby, with measurements placing it about 500 light-years away and half a light-year across. It is not known exactly how molecular cloud s like Barnard 68 form, but it is known that these clouds are themselves likely places for new stars to form . In fact, Barnard 68 itself has been found likely to collapse and form a new star system. It is possible to look right through the cloud in infrared light. Tomorrow's Picture: open space",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+          "credit": "FORS Team , 8.2-meter VLT Antu , ESO",
+          "alt": "A dark comma-shaped cloud appears in the middle of a dense field of stars. No stars are visible through the center of the cloud."
+        }
+      },
+      "commentary": "2026-11-29 的每日天文图《Barnard 68: Dark Molecular Cloud》：Explanation: Where did all。今日看历史：想想这片天区在几百年前被人画成什么样子，再对比今天",
+      "cid": "img_nasa:2026-11-29"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "369267",
+        "title": "La Vierge adorent l'Enfant Jesus",
+        "artist": "Jean Morin",
+        "date": "1605",
+        "style": "古典艺术",
+        "description": "Etching",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP826985.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/dp/web-large/DP826985.jpg",
+        "local_path": "daily/2026-11-29/met_La_Vierge_adorent_l_Enfant_Jesus_18cf43cf.jpg",
+        "extra": {
+          "department": "Drawings and Prints",
+          "culture": "",
+          "period": "",
+          "medium": "Etching",
+          "dimensions": "image: 17 11/16 x 13 1/16 in. (45 x 33.2 cm)",
+          "creditLine": "Harris Brisbane Dick Fund, 1945",
+          "tags": [
+            {
+              "term": "Madonna and Child",
+              "AAT_URL": "http://vocab.getty.edu/page/ia/901000052",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q9309699"
+            }
+          ]
+        }
+      },
+      "commentary": "《La Vierge adorent l'Enfant Jesus》：Etching、1605。今日看历史：对比今天的同类题材，哪些做法留下了，哪些悄悄消失了。",
+      "cid": "img_met:369267"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-11-17",
+        "title": "Milky Way versus Aurora",
+        "artist": "Guillaume Scheib",
+        "date": "2026-11-17",
+        "style": "天文",
+        "description": "Explanation: Are these two giant arches battling for control of the sky? No, but it sure looks like it! The arch on the left is the central band of our Milky Way Galaxy , an ancient system of stars, gas, and dust that predates our Earth and is very far away. The arch on the right, by contrast, is an",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/GalaxyVsAurora_Scheib_960.jpg?w=960&h=1200&fit=clip",
+        "image_url_large": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/GalaxyVsAurora_Scheib_960.jpg?w=960&h=1200&fit=clip",
+        "local_path": "daily/2026-11-29/nasa_2026-11-17_0c292471.jpg",
+        "extra": {
+          "apod_date": "2026-11-17",
+          "explanation_full": "Explanation: Are these two giant arches battling for control of the sky? No, but it sure looks like it! The arch on the left is the central band of our Milky Way Galaxy , an ancient system of stars, gas, and dust that predates our Earth and is very far away. The arch on the right, by contrast, is an auroral ribbon that is only hours old, composed of energized atoms and molecules , and is close by -- right in Earth's upper atmosphere . These chance-superposed titan s have our Sun in common, a stellar member of the Milky Way that ejects energetic particles which create aurora s. Far behind the middle of the auroral arch is the Big Dipper . Even farther in the distance is the Andromeda galaxy -- the bright spot near the top of the frame, just left of center. The featured image was taken about a month ago from Kvaløya in northern Norway . Tomorrow's picture: open space",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-november-17-milky-way-versus-aurora/",
+          "credit": "Guillaume Scheib",
+          "alt": "A starry night sky is seen above water and some islands. In the night sky are two bright arches that are nearly vertical. On the left is the textured Milky Way and on the right is a  smoother ribbon of aurora. Please see the explanation for more detailed information."
+        }
+      },
+      "commentary": "2026-11-17 的每日天文图《Milky Way versus Aurora》：Explanation: Are these two。今日看历史：记住这张图的拍摄或发布日期，想想那时人类刚发现了什么。",
+      "cid": "img_nasa:2026-11-17"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
