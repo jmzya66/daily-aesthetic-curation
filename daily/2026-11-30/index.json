@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-30",
+  "theme": "今日看构图：注意画面元素的『视觉重量』与『留白节奏』。",
+  "generated_at": "2026-11-30T08:39:09",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "665786",
+        "title": "Les Singuliers et Nouveaux Portraicts... page 55 (verso)",
+        "artist": "Federico de Vinciolo",
+        "date": "1588",
+        "style": "古典艺术",
+        "description": "Woodcut",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP364061.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/dp/web-large/DP364061.jpg",
+        "local_path": "daily/2026-11-30/met_Les_Singuliers_et_Nouveaux_Portraicts..._page_55_verso__c0d0e130.jpg",
+        "extra": {
+          "department": "Drawings and Prints",
+          "culture": "",
+          "period": "",
+          "medium": "Woodcut",
+          "dimensions": "Overall: 8 1/16 x 6 5/16 in. (20.5 x 16 cm)",
+          "creditLine": "Rogers Fund, 1918",
+          "tags": [
+            {
+              "term": "Ornament",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300164595",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q335261"
+            }
+          ]
+        }
+      },
+      "commentary": "《Les Singuliers et Nouveaux Portraicts... page 55 (verso)》：Woodcut、1588。今日看构图：眯起眼只看大轮廓，数数留白占了多大、又留给了谁。",
+      "cid": "img_met:665786"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "pVq6YhmDPtk",
+        "title": "red and blue doodle artwork with black background",
+        "artist": "hao wang",
+        "date": "2017-03-03",
+        "style": "摄影",
+        "description": "red and blue doodle artwork with black background",
+        "image_url": "https://images.unsplash.com/photo-1488554378835-f7acf46e6c98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDI3OTQyfA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1488554378835-f7acf46e6c98?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDI3OTQyfA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "abstract",
+          "color": "#260c0c",
+          "location": null,
+          "portfolio_url": "https://unsplash.com/@danranwanghao",
+          "photo_page_url": "https://unsplash.com/photos/red-and-blue-doodle-artwork-with-black-background-pVq6YhmDPtk?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@danranwanghao?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/pVq6YhmDPtk/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDI3OTQyfA",
+          "tags": [],
+          "width": 5471,
+          "height": 3647
+        }
+      },
+      "commentary": "摄影《red and blue doodle artwork with black background》，关键词 abstract、#260c0c。今日看构图：把画面横竖各切一刀，比一比四条边的重量是不是平衡。",
+      "cid": "img_unsplash:pVq6YhmDPtk"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-11-10",
+        "title": "Saturn Behind the Moon",
+        "artist": "Roberto Ortu",
+        "date": "2026-11-10",
+        "style": "天文",
+        "description": "Explanation: Sometimes Saturn disappears. It doesn't really go away, of course -- it just disappears from our view when Earth's Moon moves in front. Such a Saturn ian eclipse, more formally called an occultation , was visible in early 2025 along a small swath of Earth -- from Greenland through centr",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Moonsaturn6_Ortu_2124.jpg?w=1080&h=804&fit=clip",
+        "image_url_large": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Moonsaturn6_Ortu_2124.jpg?w=1080&h=804&fit=clip",
+        "local_path": "daily/2026-11-30/nasa_2026-11-10_b69afa84.jpg",
+        "extra": {
+          "apod_date": "2026-11-10",
+          "explanation_full": "Explanation: Sometimes Saturn disappears. It doesn't really go away, of course -- it just disappears from our view when Earth's Moon moves in front. Such a Saturn ian eclipse, more formally called an occultation , was visible in early 2025 along a small swath of Earth -- from Greenland through central Europe and into northern Africa . The featured image is a digital fusion of three images, the first of just Saturn before it disappeared, and then two more of the Moon with different exposure lengths. The images were taken from Sardinia , Italy , after sunset. The bright dot near Saturn is not a moon of Saturn , but rather the star 85 Aquarii , which is further behind Saturn than Saturn is behind the Moon. The next time the Moon moves in front of Saturn, as visible from some place on Earth , will be in 2031. Tomorrow's picture: small but mighty",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-november-10-saturn-behind-the-moon/",
+          "credit": "Roberto Ortu",
+          "alt": "The curving surface of the Moon occupies the lower half of the image. Just above center the planet Saturn appears, far in the distance."
+        }
+      },
+      "commentary": "2026-11-10 的每日天文图《Saturn Behind the Moon》：Explanation: Sometimes Sat。今日看构图：找一条藏起来的对角线，很多安排都压在这条线上。",
+      "cid": "img_nasa:2026-11-10"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "wQLAGv4_OYs",
+        "title": "blue and orange smoke",
+        "artist": "Lucas K",
+        "date": "2018-11-08",
+        "style": "摄影",
+        "description": "blue and orange smoke",
+        "image_url": "https://images.unsplash.com/photo-1541701494587-cb58502866ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDI3OTQyfA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1541701494587-cb58502866ab?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDI3OTQyfA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "abstract",
+          "color": "#0c2626",
+          "location": "Grand Rapids, MI",
+          "portfolio_url": "https://unsplash.com/@aznbokchoy",
+          "photo_page_url": "https://unsplash.com/photos/blue-and-orange-smoke-wQLAGv4_OYs?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@aznbokchoy?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/wQLAGv4_OYs/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDI3OTQyfA",
+          "tags": [],
+          "width": 6720,
+          "height": 4480
+        }
+      },
+      "commentary": "摄影《blue and orange smoke》，关键词 abstract、#0c2626。今日看构图：先别看主体，找画面里最重的那一块，看它把视线推向哪里。",
+      "cid": "img_unsplash:wQLAGv4_OYs"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
