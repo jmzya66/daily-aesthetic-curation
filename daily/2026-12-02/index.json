@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-02",
+  "theme": "今日看光影：想象光源方向，思考艺术家如何『用暗托亮』。",
+  "generated_at": "2026-12-01T16:15:03",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "852238",
+        "title": "Part of an ear stud",
+        "artist": "Unknown",
+        "date": "ca. 1386–1347 BCE",
+        "style": "古典艺术",
+        "description": "Glass",
+        "image_url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-Unacc_MAL_TrayC_EGDP023425.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-Unacc_MAL_TrayC_EGDP023425.jpg",
+        "local_path": "daily/2026-12-02/met_Part_of_an_ear_stud_993955ff.jpg",
+        "extra": {
+          "department": "Egyptian Art",
+          "culture": "",
+          "period": "New Kingdom",
+          "medium": "Glass",
+          "dimensions": "",
+          "creditLine": "Rogers Fund, 1912",
+          "tags": []
+        }
+      },
+      "commentary": "《Part of an ear stud》：Glass、New Kingdom、ca. 1386–1347 BCE。今日看光影：留意最暗的地方：暗不是没画，是用来把亮处托起来的。",
+      "cid": "img_met:852238"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "lhnOvu72BM8",
+        "title": "a red and blue abstract painting",
+        "artist": "Cassi Josh",
+        "date": "2018-04-26",
+        "style": "摄影",
+        "description": "a red and blue abstract painting",
+        "image_url": "https://images.unsplash.com/photo-1524721696987-b9527df9e512?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTQxNjk3fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1524721696987-b9527df9e512?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTQxNjk3fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "abstract",
+          "color": "#0c2640",
+          "location": "chennai",
+          "portfolio_url": "https://unsplash.com/@cassi_josh",
+          "photo_page_url": "https://unsplash.com/photos/a-red-and-blue-abstract-painting-lhnOvu72BM8?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@cassi_josh?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/lhnOvu72BM8/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTQxNjk3fA",
+          "tags": [],
+          "width": 3201,
+          "height": 1799
+        }
+      },
+      "commentary": "摄影《a red and blue abstract painting》，关键词 abstract、#0c2640。今日看光影：找一处渐变最慢的过渡，那里藏着作者对材质的判断。",
+      "cid": "img_unsplash:lhnOvu72BM8"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-11-08",
+        "title": "Major Fireball Meteor",
+        "artist": "Ollie Taylor",
+        "date": "2026-11-08",
+        "style": "天文",
+        "description": "Explanation: The sky glows with soft pinkish colors of fading twilight in this serendipitous mountaintop vista. Taken in subfreezing temperatures, the thoughtfully composed photo shows snowy, rugged peaks seen from a mountain pass on 2017 November 14. Below lies the village of La Villa, Alta Badia i",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/meteor2017_Taylor_1200.jpg/jcr:content/renditions/cq5dam.thumbnail.48.48.png",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/meteor2017_Taylor_1200.jpg/jcr:content/renditions/cq5dam.thumbnail.48.48.png",
+        "local_path": "daily/2026-12-02/nasa_2026-11-08_9e048ea3.jpg",
+        "extra": {
+          "apod_date": "2026-11-08",
+          "explanation_full": "Explanation: The sky glows with soft pinkish colors of fading twilight in this serendipitous mountaintop vista. Taken in subfreezing temperatures, the thoughtfully composed photo shows snowy, rugged peaks seen from a mountain pass on 2017 November 14. Below lies the village of La Villa, Alta Badia in Italy 's Dolomite Alps . Above the nestled village lights, the constellation Ursa Major hangs over the northern horizon. But most stunning is the intense fireball meteor. It was captured during the camera's exposure by chance as it flashed east to west across the northern horizon, under Ursa Major's familiar Big Dipper asterism . Sightings of this major fireball meteor were widely reported in European skies, making it one of the most reported fireball events ever for planet Earth's American Meteor Society and the International Meteor Organization . The meteor's measured track over Germany is consistent with its origin near the active radiant of November's Northern Taurid Meteor Shower , a shower associated with dust from Encke's comet . Tomorrow's picture: witch sky?",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-november-8-major-fireball-meteor/",
+          "credit": "Ollie Taylor",
+          "alt": "A mountainous landscape with snow and trees is seen  below a starry sky. A pink band is visible on the horizon.  Coming down from the sky is a bright meteor trail. Just above the meteor are the stars of the Big Dipper.  Please see the explanation for more detailed information."
+        }
+      },
+      "commentary": "2026-11-08 的每日天文图《Major Fireball Meteor》：Explanation: The sky glows。今日看光影：比一比最亮与最暗的差距，反差越大，情绪通常越紧。",
+      "cid": "img_nasa:2026-11-08"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "688Fna1pwOQ",
+        "title": "low angle photography of building",
+        "artist": "Julien Moreau",
+        "date": "2016-04-13",
+        "style": "摄影",
+        "description": "low angle photography of building",
+        "image_url": "https://images.unsplash.com/photo-1460574283810-2aab119d8511?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTQxNjk3fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1460574283810-2aab119d8511?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTQxNjk3fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "abstract",
+          "color": "#c0d9d9",
+          "location": "Los Angeles",
+          "portfolio_url": "https://unsplash.com/@junoless",
+          "photo_page_url": "https://unsplash.com/photos/low-angle-photography-of-building-688Fna1pwOQ?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@junoless?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/688Fna1pwOQ/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MTQxNjk3fA",
+          "tags": [],
+          "width": 5512,
+          "height": 3708
+        }
+      },
+      "commentary": "摄影《low angle photography of building》，关键词 abstract、#c0d9d9。今日看光影：先猜光源在画面外的哪个方向，再看影子对不对得上。",
+      "cid": "img_unsplash:688Fna1pwOQ"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
