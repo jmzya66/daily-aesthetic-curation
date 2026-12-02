@@ -22,7 +22,7 @@ import random
 import re
 import sys
 from dataclasses import asdict
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -33,11 +33,18 @@ from dotenv import load_dotenv
 ROOT = Path(__file__).parent.parent.resolve()
 sys.path.insert(0, str(ROOT))
 
-from src.models import Artwork, ensure_dir, today_str  # noqa: E402
+from src.models import Artwork, ensure_dir  # noqa: E402
 from src.fetchers import met_museum, unsplash, nasa_apod  # noqa: E402
 from src.ai_commentary import generate_batch  # noqa: E402
 from src.pushers.email_sender import send_email  # noqa: E402
 from src.pushers.wechat_sender import send as send_wechat  # noqa: E402
+
+# cron 的名义时刻（北京时区）。必须与 .github/workflows/daily.yml 的 cron 保持一致：
+# 当前 cron 是 UTC 00:17 = 北京 08:17，改 cron 时请同步改这里，否则跨午夜判定会算错。
+CRON_BJ_HOUR = 8
+CRON_BJ_MINUTE = 17
+# 延迟达到该小时数时发一条微信告警（平台派发异常，正常应在数分钟内）
+DELAY_ALERT_HOURS = 18
 
 
 # ============ 配置加载 ============
@@ -267,7 +274,45 @@ def pick_artworks(
 
 # ============ 主流程 ============
 
-def _notify_failure(cfg: dict[str, Any], date_str: str, reason: str) -> bool:
+def _course_date() -> str:
+    """返回本次课期（北京日期 YYYY-MM-DD）。
+
+    GitHub Actions 的 schedule 派发可能延迟数小时并跨过午夜（实测 12-01 的 cron
+    晚 15h57m，到北京 12-02 00:14 才跑）。若直接用运行日，前一天那课会永久缺失。
+    规则：schedule 事件且运行时刻早于 cron 的北京时刻 → 说明已跨过午夜，课期归前一天；
+    手动触发（workflow_dispatch）与正常时段仍用运行日。
+    """
+    now_bj = datetime.now(timezone(timedelta(hours=8)))
+    if os.getenv("GITHUB_EVENT_NAME", "") != "schedule":
+        return now_bj.strftime("%Y-%m-%d")
+    cron_bj = now_bj.replace(
+        hour=CRON_BJ_HOUR, minute=CRON_BJ_MINUTE, second=0, microsecond=0
+    )
+    if now_bj < cron_bj:
+        return (now_bj - timedelta(days=1)).strftime("%Y-%m-%d")
+    return now_bj.strftime("%Y-%m-%d")
+
+
+def _delay_hours(date_str: str) -> float:
+    """估算本次运行相对「课期 cron 名义时刻」延迟了多少小时。
+
+    课期已按 _course_date() 回溯，所以跨午夜时算出来的是真实延迟。
+    边界：若延迟超过 24h 且课期被归到当天，这里会低估，需靠告警人工复核。
+    """
+    now_bj = datetime.now(timezone(timedelta(hours=8)))
+    try:
+        nominal = datetime.strptime(date_str, "%Y-%m-%d").replace(
+            hour=CRON_BJ_HOUR, minute=CRON_BJ_MINUTE, second=0, microsecond=0,
+            tzinfo=timezone(timedelta(hours=8)),
+        )
+    except ValueError:
+        return 0.0
+    return (now_bj - nominal).total_seconds() / 3600
+
+
+def _notify_failure(
+    cfg: dict[str, Any], date_str: str, reason: str, title_prefix: str = "失败"
+) -> bool:
     """失败时通过微信发一条纯文字告警；dry-run 或未配微信通道则跳过。
 
     成功时只发邮件图文，微信只承担告警职责，避免同一内容发两遍。
@@ -279,7 +324,7 @@ def _notify_failure(cfg: dict[str, Any], date_str: str, reason: str) -> bool:
     if not cfg.get("wechat", {}).get("channel"):
         print("[alert] 未配置微信通道，跳过失败告警")
         return False
-    title = f"【审美日课·失败】{date_str}"
+    title = f"【审美日课·{title_prefix}】{date_str}"
     content = f"{reason}\n\n请到仓库 Actions 查看最近一次运行的日志。"
     try:
         ok = send_wechat(
@@ -335,8 +380,12 @@ def _write_archive(
 def run(config_path: str = "config.yaml") -> int:
     cfg = load_config(config_path)
     dry_run = cfg.get("debug", {}).get("dry_run", False)
-    date_str = today_str()
+    # 课期按「cron 名义日」算，跨午夜补发时不丢前一天（见 _course_date）
+    date_str = _course_date()
     theme = _pick_theme(date_str)
+    delay_h = _delay_hours(date_str)
+    if os.getenv("GITHUB_EVENT_NAME", "") == "schedule" and delay_h >= DELAY_ALERT_HOURS:
+        print(f"[main] ⚠️ 极端延迟：课期 {date_str} 实际延迟约 {delay_h:.1f} 小时")
 
     print(f"\n========== 每日审美推送 · {date_str} ==========")
     print(f"主题：{theme}")
@@ -352,10 +401,22 @@ def run(config_path: str = "config.yaml") -> int:
         try:
             prev = json.loads(archive_path.read_text(encoding="utf-8"))
             if prev.get("pushed"):
+                # ::notice:: 让「跳过」在 Actions Annotations 里可见，不再静默
+                print(f"::notice::课期 {date_str} 已推送过，本次跳过（幂等保护）")
                 print("[main] 今日已推送，跳过（幂等保护）")
                 return 0
         except Exception as exc:
             print(f"[main] 读取历史归档失败，按未推送处理: {exc}")
+
+    # 极端延迟告警：回溯也盖不住的超长延迟，至少让你知道这课迟到了
+    if not dry_run and os.getenv("GITHUB_EVENT_NAME", "") == "schedule" \
+            and delay_h >= DELAY_ALERT_HOURS:
+        _notify_failure(
+            cfg, date_str,
+            f"定时任务延迟约 {delay_h:.0f} 小时才运行，课期按 {date_str} 计。"
+            f"若延迟继续扩大（超过 24 小时），可能出现漏课。",
+            title_prefix="延迟",
+        )
 
     # 1. 抓图（尽量避开最近 N 天已推过的作品）
     dedup_days = int(cfg.get("schedule", {}).get("dedup_days", 7))
@@ -514,7 +575,13 @@ def _update_index(output_dir: Path, today: str, theme: str, count: int) -> None:
             if l.startswith("- ") and not l.startswith(f"- **{today}**")
         ]
     history.insert(0, line)
-    history = history[:7]
+
+    # 按日期倒序：回溯补发（如 12-02 凌晨补 12-01）时，新行不应插到更晚日期之前
+    def _line_date(l: str) -> str:
+        m = re.match(r"- \*\*(\d{4}-\d{2}-\d{2})\*\*", l)
+        return m.group(1) if m else ""
+
+    history = sorted(history, key=_line_date, reverse=True)[:7]
     body = "# 每日审美日课 · 最近 7 天\n\n" + "\n".join(history) + "\n"
     index_path.write_text(body, encoding="utf-8")
 
