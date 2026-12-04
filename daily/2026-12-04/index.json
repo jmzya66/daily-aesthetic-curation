@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-04",
+  "theme": "今日看情绪：闭上眼回想这张图，它让你感到什么？",
+  "generated_at": "2026-12-04T01:12:40",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "eiqJBh7eHDU",
+        "title": "river between trees and rocks",
+        "artist": "Daniel Beilinson",
+        "date": "2014-10-14",
+        "style": "摄影",
+        "description": "river between trees and rocks",
+        "image_url": "https://images.unsplash.com/uploads/141327328038701afeede/eda0fb7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzQ2NzU0fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/uploads/141327328038701afeede/eda0fb7c?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzQ2NzU0fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "nature",
+          "color": "#26260c",
+          "location": null,
+          "portfolio_url": "https://unsplash.com/@daniel",
+          "photo_page_url": "https://unsplash.com/photos/river-between-trees-and-rocks-eiqJBh7eHDU?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@daniel?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/eiqJBh7eHDU/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzQ2NzU0fA",
+          "tags": [],
+          "width": 3504,
+          "height": 2336
+        }
+      },
+      "commentary": "摄影《river between trees and rocks》，关键词 nature、#26260c。今日看情绪：如果配一段音乐，你会选什么速度？答案往往就是画面的节奏。",
+      "cid": "img_unsplash:eiqJBh7eHDU"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-11-18",
+        "title": "A Medium-Sized Solar Flare",
+        "artist": "Mario Cogo",
+        "date": "2026-11-18",
+        "style": "天文",
+        "description": "Explanation: What a flare for the chromatic ! Today’s image combines a series of images taken over ten minutes capturing the Sun ’s chromosphere , the layer of the Sun ’s atmosphere above its surface where the temperature rises . Why would the Sun become hotter farther away from its core ? This is p",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/solar_M_flare.jpg?w=1080&h=993&fit=clip",
+        "image_url_large": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/solar_M_flare.jpg?w=1080&h=993&fit=clip",
+        "local_path": "daily/2026-12-04/nasa_2026-11-18_38c521ab.jpg",
+        "extra": {
+          "apod_date": "2026-11-18",
+          "explanation_full": "Explanation: What a flare for the chromatic ! Today’s image combines a series of images taken over ten minutes capturing the Sun ’s chromosphere , the layer of the Sun ’s atmosphere above its surface where the temperature rises . Why would the Sun become hotter farther away from its core ? This is potentially due to energy from the swirling magnetic fields extending up through the Sun’s atmosphere. Those same magnetic fields can twist and snap , releasing light and energetic particles as a solar flare . The H-alpha filter used for today’s image captures light from energized hydrogen atoms as they travel off the Sun’s surface during a flare on May 14, 2025. This flare was classified as an M1 based on GOES observations , meaning it was moderately bright in X-rays . M-class flares can cause radio blackouts at Earth’s poles and minor radiation storms that can harm astronauts. They aren’t even the most powerful flares ! NASA, NOAA , and other agencies monitor the Sun to predict and identify such storms so we can protect humans on Earth and in space. Tomorrow's picture: a horse of a different color",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-november-18-an-m-class-solar-flare/",
+          "credit": "Mario Cogo",
+          "alt": "A piece of the Sun takes up half the image. The Sun looks fuzzy and swirling with energetic hydrogen atoms. A bright and dark spot are visible on the Sun, associated with a sun spot. A wisp of hydrogen reaches off of the edge of the Sun."
+        }
+      },
+      "commentary": "2026-11-18 的每日天文图《A Medium-Sized Solar Flare》：Explanation: What a flare 。今日看情绪：先别分析，记下第一秒的身体反应：是想靠近还是想退开。",
+      "cid": "img_nasa:2026-11-18"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-12-01",
+        "title": "Asteroids Didymos and Dimorphos After Impact",
+        "artist": "ESA , Hera mission",
+        "date": "2026-12-01",
+        "style": "天文",
+        "description": "Explanation: What happens to a small asteroid if you crash something into it? That is what NASA 's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos . The goal was planetary defense -- to see if a potentially hazardous asteroid could be effect",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg?w=960&h=1074&fit=clip",
+        "image_url_large": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg?w=960&h=1074&fit=clip",
+        "local_path": "daily/2026-12-04/nasa_2026-12-01_2097b80e.jpg",
+        "extra": {
+          "apod_date": "2026-12-01",
+          "explanation_full": "Explanation: What happens to a small asteroid if you crash something into it? That is what NASA 's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos . The goal was planetary defense -- to see if a potentially hazardous asteroid could be effectively deflected. Humanity learned that, indeed, sometimes it can . To find out more details of what happened, though, ESA launched the Hera mission , which arrived in late October to image the asteroid pair . In the featured Hera image , the larger Didymos looks just like it used to -- but impacted Dimorphos , on the upper left, does not. Close inspection shows that smaller Dimorphos now has a new flattened region roughly the size of a stadium. This region will be closely studied to see how future Earth-defense impactors might be even better designed. Tomorrow's picture: a bell",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+          "credit": "ESA , Hera mission",
+          "alt": "A dark sky shows two rocky asteroids. The larger one on the  lower right has many surface boulders, while the smaller on the the upper left has an unusually flat region on its right side."
+        }
+      },
+      "commentary": "2026-12-01 的每日天文图《Asteroids Didymos and Dimorphos After Impact》：Explanation: What happens 。今日看情绪：给这张图一个情绪词，再找画",
+      "cid": "img_nasa:2026-12-01"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "337471",
+        "title": "Fishing Scene",
+        "artist": "Léon Davent",
+        "date": "1547",
+        "style": "古典艺术",
+        "description": "Etching",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP855029.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/dp/web-large/DP855029.jpg",
+        "local_path": "daily/2026-12-04/met_Fishing_Scene_1f6ca912.jpg",
+        "extra": {
+          "department": "Drawings and Prints",
+          "culture": "",
+          "period": "",
+          "medium": "Etching",
+          "dimensions": "Sheet (trimmed/oval): 11 1/2 × 13 3/8 in. (29.2 × 34 cm)",
+          "creditLine": "Gift of Burton Emmett. 1929",
+          "tags": [
+            {
+              "term": "Men",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+            },
+            {
+              "term": "Fishing",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300239470",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q14373"
+            },
+            {
+              "term": "Rivers",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300008707",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q4022"
+            },
+            {
+              "term": "Boats",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300178749",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q35872"
+            }
+          ]
+        }
+      },
+      "commentary": "《Fishing Scene》：Etching、1547。今日看情绪：看久一点，留意情绪会不会从最初那个慢慢漂移。",
+      "cid": "img_met:337471"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
