@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-06",
+  "theme": "今日看历史：了解一下作品的创作年代与同时代发生了什么。",
+  "generated_at": "2026-12-06T07:46:30",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-11-12",
+        "title": "Moon, Venus and Spica Meet",
+        "artist": "Włodzimierz Bubak",
+        "date": "2026-11-12",
+        "style": "天文",
+        "description": "Explanation: Not all those who wander are lost. A night sky example is that planets wander, and in fact the very word \"planet\" comes from \"wandering star\" in Greek. As planets shift relative to fixed stars , they may appear from our perspective to get closer to other astronomical objects. Such meeti",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/conjunction-bubak.jpg?w=1080&h=1350&fit=clip",
+        "image_url_large": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/conjunction-bubak.jpg?w=1080&h=1350&fit=clip",
+        "local_path": "daily/2026-12-06/nasa_2026-11-12_b9ab8c42.jpg",
+        "extra": {
+          "apod_date": "2026-11-12",
+          "explanation_full": "Explanation: Not all those who wander are lost. A night sky example is that planets wander, and in fact the very word \"planet\" comes from \"wandering star\" in Greek. As planets shift relative to fixed stars , they may appear from our perspective to get closer to other astronomical objects. Such meetings are called conjunctions . They don't happen by chance, but follow the precise laws of celestial mechanics . This peaceful image , captured in Poland , shows the crescent Moon above the Tatra Mountains , and bright Venus close by, a little lower in the horizon. The bright star to the left of Venus is Spica in the constellation of Virgo , the Maiden. Spica is one of the brightest stars in the sky, only about 250 light-years away. It was found in 1890 that Spica is a binary star: two massive blue stars orbiting each other every 4 days. But earlier this year it was reported that Spica, the current companion of wandering Venus, is actually a triple system . Tomorrow's picture: what's next?",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-november-12-moon-venus-and-spica-meet/",
+          "credit": "Włodzimierz Bubak",
+          "alt": "A crescent moon and bright Venus appear beyond a mountain in a rural area at dusk."
+        }
+      },
+      "commentary": "2026-11-12 的每日天文图《Moon, Venus and Spica Meet》：Explanation: Not all those。今日看历史：这是哪台望远镜或哪次任务拍的？工具决定了它能看见什么。",
+      "cid": "img_nasa:2026-11-12"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "884928",
+        "title": "Heads of a faun and a reclining woman (Les têtes d'une jeune femme et d'un faune)",
+        "artist": "Jacques Louis David",
+        "date": "ca. 1792–96",
+        "style": "古典艺术",
+        "description": "Pen and dark brown iron gall ink",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-25862-001.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-25862-001.jpg",
+        "local_path": "daily/2026-12-06/met_Heads_of_a_faun_and_a_reclining_woman_Les_têtes_d_une_jeune_femme_et_d_un_faune__ebdcc00d.jpg",
+        "extra": {
+          "department": "Drawings and Prints",
+          "culture": "",
+          "period": "",
+          "medium": "Pen and dark brown iron gall ink",
+          "dimensions": "Sheet: 6 1/8 × 7 11/16 in. (15.5 × 19.5 cm)",
+          "creditLine": "Harry G. Sperling Fund, 2022",
+          "tags": [
+            {
+              "term": "Heads",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300375054",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q3409626"
+            },
+            {
+              "term": "Women",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+            },
+            {
+              "term": "Fauns",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300386072",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q223194"
+            }
+          ]
+        }
+      },
+      "commentary": "《Heads of a faun and a reclining woman (Les têtes d'une jeune femme et d'un faune)》：Pen and dark brown iron ga",
+      "cid": "img_met:884928"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "JDN-_FIqB3k",
+        "title": "aerial photography of red and gray building",
+        "artist": "All Bong",
+        "date": "2016-06-13",
+        "style": "摄影",
+        "description": "aerial photography of red and gray building",
+        "image_url": "https://images.unsplash.com/photo-1465804575741-338df8554e02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NTQzMTg1fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1465804575741-338df8554e02?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NTQzMTg1fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "architecture",
+          "color": "#d9d9d9",
+          "location": "Paris",
+          "portfolio_url": "https://unsplash.com/@all_bong",
+          "photo_page_url": "https://unsplash.com/photos/aerial-photography-of-red-and-gray-building-JDN-_FIqB3k?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@all_bong?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/JDN-_FIqB3k/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NTQzMTg1fA",
+          "tags": [],
+          "width": 4912,
+          "height": 3264
+        }
+      },
+      "commentary": "摄影《aerial photography of red and gray building》，关键词 architecture、#d9d9d9。今日看历史：对比同类题材的经典照片，这张的取景有什么不一样的选择。",
+      "cid": "img_unsplash:JDN-_FIqB3k"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "3597",
+        "title": "Figure Group",
+        "artist": "Chelsea Factory",
+        "date": "1765–75",
+        "style": "古典艺术",
+        "description": "Porcelain",
+        "image_url": "https://images.metmuseum.org/CRDImages/ad/web-large/117426.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/ad/web-large/117426.jpg",
+        "local_path": "daily/2026-12-06/met_Figure_Group_63b3e5c3.jpg",
+        "extra": {
+          "department": "The American Wing",
+          "culture": "British",
+          "period": "",
+          "medium": "Porcelain",
+          "dimensions": "H. 13 1/4 in. (33.7 cm)",
+          "creditLine": "Harris Brisbane Dick Fund, 1938",
+          "tags": [
+            {
+              "term": "Men",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+            },
+            {
+              "term": "Women",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+            }
+          ]
+        }
+      },
+      "commentary": "《Figure Group》：Porcelain、British、1765–75。今日看历史：记住创作年代，想想那一年别处正在发生什么。",
+      "cid": "img_met:3597"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
