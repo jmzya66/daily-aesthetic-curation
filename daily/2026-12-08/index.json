@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-08",
+  "theme": "今日看色彩：留意色温冷暖的对比，以及你第一眼被什么颜色吸引。",
+  "generated_at": "2026-12-08T11:00:08",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "t7QVWamWhOk",
+        "title": "silhouette mountain under orange sky",
+        "artist": "Maria Teneva",
+        "date": "2019-09-18",
+        "style": "摄影",
+        "description": "silhouette mountain under orange sky",
+        "image_url": "https://images.unsplash.com/photo-1568826194525-35395902562a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NzI3NjAxfA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1568826194525-35395902562a?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NzI3NjAxfA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "minimal",
+          "color": "#262626",
+          "location": null,
+          "portfolio_url": "https://unsplash.com/@miteneva",
+          "photo_page_url": "https://unsplash.com/photos/silhouette-mountain-under-orange-sky-t7QVWamWhOk?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@miteneva?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/t7QVWamWhOk/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NzI3NjAxfA",
+          "tags": [],
+          "width": 4896,
+          "height": 3264
+        }
+      },
+      "commentary": "摄影《silhouette mountain under orange sky》，关键词 minimal、#262626。今日看色彩：数数全画用了几种颜色，少不一定寡淡，多也不一定热闹。",
+      "cid": "img_unsplash:t7QVWamWhOk"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "721995",
+        "title": "Persian, from Types of Nationalities (N240) issued by Kinney Bros.",
+        "artist": "Kinney Brothers Tobacco Company",
+        "date": "1890",
+        "style": "古典艺术",
+        "description": "Commercial color lithograph",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DPB875099.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/dp/web-large/DPB875099.jpg",
+        "local_path": "daily/2026-12-08/met_Persian_from_Types_of_Nationalities_N240_issued_by_Kinney_Bros._4c5a267c.jpg",
+        "extra": {
+          "department": "Drawings and Prints",
+          "culture": "",
+          "period": "",
+          "medium": "Commercial color lithograph",
+          "dimensions": "Sheet (Folded): 2 11/16 × 1 7/16 in. (6.8 × 3.7 cm)\r\nSheet (Unfolded): 6 7/8 × 1 7/16 in. (17.4 × 3.7 cm)",
+          "creditLine": "The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick",
+          "tags": [
+            {
+              "term": "Men",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+            }
+          ]
+        }
+      },
+      "commentary": "《Persian, from Types of Nationalities (N240) issued by Kinney Bros.》：Commercial color lithograp、1890。今日看色彩：先说出",
+      "cid": "img_met:721995"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-11-15",
+        "title": "Leonid Meteors Through Orion",
+        "artist": "Luo Hongyang",
+        "date": "2026-11-15",
+        "style": "天文",
+        "description": "Explanation: Where will the next meteor appear? Even during a meteor shower, it is practically impossible to know. Therefore, a good way to enjoy a meteor shower is to find a place where you can sit comfortably and monitor a great expanse of dark sky. And it may be satisfying to share this experienc",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Leonids2022_Hongyang_2880.jpg?w=1080&h=1350&fit=clip",
+        "image_url_large": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Leonids2022_Hongyang_2880.jpg?w=1080&h=1350&fit=clip",
+        "local_path": "daily/2026-12-08/nasa_2026-11-15_42670442.jpg",
+        "extra": {
+          "apod_date": "2026-11-15",
+          "explanation_full": "Explanation: Where will the next meteor appear? Even during a meteor shower, it is practically impossible to know. Therefore, a good way to enjoy a meteor shower is to find a place where you can sit comfortably and monitor a great expanse of dark sky. And it may be satisfying to share this experience with a friend. The meteor shower depicted was the 2022 Leonids and the view is from Hainan , China looking out over the South China Sea . Meteor streaks captured over a few hours were isolated and added to a foreground image recorded earlier. Leonid meteor streaks trace back to the constellation of Leo and were here seen streaking across the constellation of Orion. The bright red planet Mars appears near the top of the image. The Leonids peak in mid-November every year and so will peak again this week. Bonding over their love of astronomy, the two pictured meteor enthusiasts, shown celebrating their common birthday this month, were later married. Tomorrow's picture: open space",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-november-15-leonid-meteors-through-orion/",
+          "credit": "Luo Hongyang",
+          "alt": "A composite showing many meteors trails streaking across a sky featuring the familiar constellation of Orion. In the foreground two people sit in adjoining chairs facing away from the camera, one holding a wand with a glowing star at the end. Please see the explanation for more detailed information."
+        }
+      },
+      "commentary": "2026-11-15 的每日天文图《Leonid Meteors Through Orion》：Explanation: Where will th。今日看色彩：分一分冷暖：暖色往往往前跑，冷色通常往后退。",
+      "cid": "img_nasa:2026-11-15"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
