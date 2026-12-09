@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-09",
+  "theme": "今日看光影：想象光源方向，思考艺术家如何『用暗托亮』。",
+  "generated_at": "2026-12-09T11:39:09",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "207360",
+        "title": "Teapot",
+        "artist": "Abraham Delfos",
+        "date": "ca. 1755",
+        "style": "古典艺术",
+        "description": "Hard-paste porcelain",
+        "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/ES3187.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/es/web-large/ES3187.jpg",
+        "local_path": "daily/2026-12-09/met_Teapot_4231b7f3.jpg",
+        "extra": {
+          "department": "European Sculpture and Decorative Arts",
+          "culture": "",
+          "period": "",
+          "medium": "Hard-paste porcelain",
+          "dimensions": "Height (with cover): 5 1/4 in. (13.3 cm)",
+          "creditLine": "Purchase, Erving Wolf Foundation Gift, in memory of Diane R. Wolf, 1983",
+          "tags": [
+            {
+              "term": "Kings",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300025481",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q12097"
+            },
+            {
+              "term": "Female Nudes",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300189568",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q40446"
+            }
+          ]
+        }
+      },
+      "commentary": "《Teapot》：Hard-paste porcelain、ca. 1755。今日看光影：先猜光源在画面外的哪个方向，再看影子对不对得上。",
+      "cid": "img_met:207360"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "dqXiw7nCb9Q",
+        "title": "gray concrete building covered trees",
+        "artist": "Danist Soh",
+        "date": "2016-01-05",
+        "style": "摄影",
+        "description": "gray concrete building covered trees",
+        "image_url": "https://images.unsplash.com/photo-1451976426598-a7593bd6d0b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2ODE2MzQzfA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1451976426598-a7593bd6d0b2?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2ODE2MzQzfA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "architecture",
+          "color": "#d9d9d9",
+          "location": "Singapore",
+          "portfolio_url": "https://unsplash.com/@danist07",
+          "photo_page_url": "https://unsplash.com/photos/gray-concrete-building-covered-trees-dqXiw7nCb9Q?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@danist07?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/dqXiw7nCb9Q/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2ODE2MzQzfA",
+          "tags": [],
+          "width": 4896,
+          "height": 3264
+        }
+      },
+      "commentary": "摄影《gray concrete building covered trees》，关键词 architecture、#d9d9d9。今日看光影：留意最暗的地方：暗不是没画，是用来把亮处托起来的。",
+      "cid": "img_unsplash:dqXiw7nCb9Q"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "ZGjbiukp_-A",
+        "title": "blue and black city buildings photography",
+        "artist": "Samson",
+        "date": "2016-05-10",
+        "style": "摄影",
+        "description": "blue and black city buildings photography",
+        "image_url": "https://images.unsplash.com/photo-1462899006636-339e08d1844e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2ODE2MzQzfA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1462899006636-339e08d1844e?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2ODE2MzQzfA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "architecture",
+          "color": "#404040",
+          "location": "Canada",
+          "portfolio_url": "https://unsplash.com/@samsonyyc",
+          "photo_page_url": "https://unsplash.com/photos/blue-and-black-city-buildings-photography-ZGjbiukp_-A?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@samsonyyc?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/ZGjbiukp_-A/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2ODE2MzQzfA",
+          "tags": [],
+          "width": 5184,
+          "height": 3456
+        }
+      },
+      "commentary": "摄影《blue and black city buildings photography》，关键词 architecture、#404040。今日看光影：找一处渐变最慢的过渡，那里藏着作者对材质的判断。",
+      "cid": "img_unsplash:ZGjbiukp_-A"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-12-07",
+        "title": "Deep Andromeda",
+        "artist": "Kay Ogetay",
+        "date": "2026-12-07",
+        "style": "天文",
+        "description": "Explanation: What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth -based astronomers because it is the nearest large spiral galaxy . To many, M31 is a familiar sight, with its dark dust lane s, bright yellowish core , and spiral arms traced by clouds of",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1080&h=727&fit=clip",
+        "image_url_large": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1080&h=727&fit=clip",
+        "local_path": "daily/2026-12-09/nasa_2026-12-07_ce0b0529.jpg",
+        "extra": {
+          "apod_date": "2026-12-07",
+          "explanation_full": "Explanation: What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth -based astronomers because it is the nearest large spiral galaxy . To many, M31 is a familiar sight, with its dark dust lane s, bright yellowish core , and spiral arms traced by clouds of bright blue stars . The featured image of Andromeda may look unfamiliar, though, because it is so deep -- taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing ionized oxygen and hydrogen gas. Most of these gas clouds likely lie in the foreground, possibly associated with pervasive interstellar clouds in and around our Milky Way Galaxy . Some of the lighter clouds around the disk, though, likely result from stars actually associated with Andromeda. Tomorrow's Picture: Roman Sees",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+          "credit": "Kay Ogetay",
+          "alt": "See Explanation. Clicking on the picture will download the highest resolution version available."
+        }
+      },
+      "commentary": "2026-12-07 的每日天文图《Deep Andromeda》：Explanation: What are thos。今日看光影：比一比最亮与最暗的差距，反差越大，情绪通常越紧。",
+      "cid": "img_nasa:2026-12-07"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
