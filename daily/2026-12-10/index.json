@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-10",
+  "theme": "今日看质感：试试观察『笔触』『材质』『颗粒感』。",
+  "generated_at": "2026-12-10T14:34:42",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "659429",
+        "title": "Essempio di recammi, page 14 (verso)",
+        "artist": "Giovanni Antonio Tagliente",
+        "date": "1530",
+        "style": "古典艺术",
+        "description": "Woodcut",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP364590.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/dp/web-large/DP364590.jpg",
+        "local_path": "daily/2026-12-10/met_Essempio_di_recammi_page_14_verso__5c97eacf.jpg",
+        "extra": {
+          "department": "Drawings and Prints",
+          "culture": "",
+          "period": "",
+          "medium": "Woodcut",
+          "dimensions": "Overall: 7 13/16 x 6 3/16 x 3/8 in. (19.8 x 15.7 x 1 cm)",
+          "creditLine": "Harris Brisbane Dick Fund, 1935",
+          "tags": [
+            {
+              "term": "Birds",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+            },
+            {
+              "term": "Ornament",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300164595",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q335261"
+            },
+            {
+              "term": "Dogs",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300265714",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q144"
+            },
+            {
+              "term": "Flowers",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+            }
+          ]
+        }
+      },
+      "commentary": "《Essempio di recammi, page 14 (verso)》：Woodcut、1530。今日看质感：留意颗粒与纹理，它们是让平面显得可信的小证据。",
+      "cid": "img_met:659429"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "KiRlN3jjVNU",
+        "title": "river near mountains",
+        "artist": "Mark Koch",
+        "date": "2018-01-22",
+        "style": "摄影",
+        "description": "river near mountains",
+        "image_url": "https://images.unsplash.com/photo-1516655855035-d5215bcb5604?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2OTEzMjc3fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1516655855035-d5215bcb5604?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2OTEzMjc3fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "nature",
+          "color": "#262626",
+          "location": null,
+          "portfolio_url": "https://unsplash.com/@markk92",
+          "photo_page_url": "https://unsplash.com/photos/river-near-mountains-KiRlN3jjVNU?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@markk92?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/KiRlN3jjVNU/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2OTEzMjc3fA",
+          "tags": [],
+          "width": 6289,
+          "height": 4193
+        }
+      },
+      "commentary": "摄影《river near mountains》，关键词 nature、#262626。今日看质感：放大看颗粒与噪点：感光元件如何记录这张照片，本身就是一种质感。",
+      "cid": "img_unsplash:KiRlN3jjVNU"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-11-28",
+        "title": "Apollo 17 VIP Site Anaglyph",
+        "artist": "Gene Cernan , Apollo 17 , NASA ; Anaglyph by Erik van Meijgaarden",
+        "date": "2026-11-28",
+        "style": "天文",
+        "description": "Explanation: Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be a",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg?w=1080&h=1164&fit=clip",
+        "image_url_large": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg?w=1080&h=1164&fit=clip",
+        "local_path": "daily/2026-12-10/nasa_2026-11-28_4564c309.jpg",
+        "extra": {
+          "apod_date": "2026-11-28",
+          "explanation_full": "Explanation: Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV camera, this parking place was also known as the VIP Site. In December of 1972 , Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans orbited overhead . The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt are still the last to walk (or drive) on the Moon . Tomorrow's picture: dark cloud",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
+          "credit": "Gene Cernan , Apollo 17 , NASA ; Anaglyph by Erik van Meijgaarden",
+          "alt": "Lunar rover on the Moon."
+        }
+      },
+      "commentary": "2026-11-28 的每日天文图《Apollo 17 VIP Site Anaglyph》：Explanation: Get out your 。今日看质感：找一处边缘：是锐利的星点，还是慢慢散开的星云，成像方式完全不",
+      "cid": "img_nasa:2026-11-28"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
