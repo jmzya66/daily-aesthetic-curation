@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-11",
+  "theme": "今日看情绪：闭上眼回想这张图，它让你感到什么？",
+  "generated_at": "2026-12-11T15:21:10",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-11-20",
+        "title": "V-G-R",
+        "artist": "Apostolos Kyriazis",
+        "date": "2026-11-20",
+        "style": "天文",
+        "description": "Explanation: On November 17, fans of interstellar spaceflight around planet Earth were invited to shine a message into the night sky. Traced by a flashlight beam switched on and off, the dashes and dots of a Morse code message captured in this time exposure from the Emirates Astronomical Observatory",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/IMG_4364N_Kyriazis.jpg",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/IMG_4364N_Kyriazis.jpg",
+        "local_path": "daily/2026-12-11/nasa_2026-11-20_62044705.jpg",
+        "extra": {
+          "apod_date": "2026-11-20",
+          "explanation_full": "Explanation: On November 17, fans of interstellar spaceflight around planet Earth were invited to shine a message into the night sky. Traced by a flashlight beam switched on and off, the dashes and dots of a Morse code message captured in this time exposure from the Emirates Astronomical Observatory are read V-G-R. That's a call sign for the Voyager 1 spacecraft currently in interstellar space some 26 billion kilometers away. How long did it take the message to reach humanity's most distant interstellar spacecraft ? Traveling at the speed of light, the answer is one day . In fact, the Voyager 1 spacecraft was confirmed to reach its one light-day distance milestone on November 18, at 10:16:07 UTC, nearly 50 years after launch in 1977. For extra credit, fans of math can calculate that at one light-day per 50 years, Voyager 1 will reach its one light-year (365 light-days) distance milestone in about 18,250 years. Tomorrow's picture: cruising",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/",
+          "credit": "Apostolos Kyriazis",
+          "alt": "Time exposure of a flashlight beam tracing out Morse code for the letters V - G - R."
+        }
+      },
+      "commentary": "2026-11-20 的每日天文图《V-G-R》：Explanation: On November 1。今日看情绪：给这张图一个情绪词，再找画面里替你作证的那个细节。",
+      "cid": "img_nasa:2026-11-20"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "343606",
+        "title": "The Death of Seneca",
+        "artist": "Jean Guillaume Moitte",
+        "date": "ca. 1770–90",
+        "style": "古典艺术",
+        "description": "Pen and black ink, brush and brown wash, heightened with white gouache on blue paper",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP807754.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/dp/web-large/DP807754.jpg",
+        "local_path": "daily/2026-12-11/met_The_Death_of_Seneca_58c8877c.jpg",
+        "extra": {
+          "department": "Drawings and Prints",
+          "culture": "",
+          "period": "",
+          "medium": "Pen and black ink, brush and brown wash, heightened with white gouache on blue paper",
+          "dimensions": "8 3/4 x 11 13/16 in.  (22.2 x 30 cm.)",
+          "creditLine": "Purchase, Gift in memory of Sir Anthony Lousada from his children, and The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 2001",
+          "tags": [
+            {
+              "term": "Sadness",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300055166",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q169251"
+            },
+            {
+              "term": "Men",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+            },
+            {
+              "term": "Death",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300151836",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q4"
+            }
+          ]
+        }
+      },
+      "commentary": "《The Death of Seneca》：Pen and black ink, brush a、ca. 1770–90。今日看情绪：看久一点，留意情绪会不会从最初那个慢慢漂移。",
+      "cid": "img_met:343606"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "l5Tzv1alcps",
+        "title": "worms eye view of buildings",
+        "artist": "Alex wong",
+        "date": "2015-05-14",
+        "style": "摄影",
+        "description": "worms eye view of buildings",
+        "image_url": "https://images.unsplash.com/photo-1431576901776-e539bd916ba2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MDAyNDY0fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1431576901776-e539bd916ba2?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MDAyNDY0fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "abstract",
+          "color": "#402626",
+          "location": "Singapore",
+          "portfolio_url": "https://unsplash.com/@killerfvith",
+          "photo_page_url": "https://unsplash.com/photos/worms-eye-view-of-buildings-l5Tzv1alcps?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@killerfvith?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/l5Tzv1alcps/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MDAyNDY0fA",
+          "tags": [],
+          "width": 5657,
+          "height": 3771
+        }
+      },
+      "commentary": "摄影《worms eye view of buildings》，关键词 abstract、#402626。今日看情绪：如果配一段音乐，你会选什么速度？答案往往就是画面的节奏。",
+      "cid": "img_unsplash:l5Tzv1alcps"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
