@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-13",
+  "theme": "今日看历史：了解一下作品的创作年代与同时代发生了什么。",
+  "generated_at": "2026-12-13T13:35:14",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "4cBVro7SHLs",
+        "title": "a black and white photo of a pattern",
+        "artist": "Armand Khoury",
+        "date": "2018-04-21",
+        "style": "摄影",
+        "description": "a black and white photo of a pattern",
+        "image_url": "https://images.unsplash.com/photo-1524351543168-8e38787614e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MTY4OTA5fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1524351543168-8e38787614e9?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MTY4OTA5fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "abstract",
+          "color": "#262626",
+          "location": null,
+          "portfolio_url": "https://unsplash.com/@armand_khoury",
+          "photo_page_url": "https://unsplash.com/photos/a-black-and-white-photo-of-a-pattern-4cBVro7SHLs?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@armand_khoury?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/4cBVro7SHLs/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MTY4OTA5fA",
+          "tags": [],
+          "width": 4032,
+          "height": 3024
+        }
+      },
+      "commentary": "摄影《a black and white photo of a pattern》，关键词 abstract、#262626。今日看历史：摄影师按下快门的那一秒之前与之后，画面外发生了什么？",
+      "cid": "img_unsplash:4cBVro7SHLs"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-12-01",
+        "title": "Asteroids Didymos and Dimorphos After Impact",
+        "artist": "ESA , Hera mission",
+        "date": "2026-12-01",
+        "style": "天文",
+        "description": "Explanation: What happens to a small asteroid if you crash something into it? That is what NASA 's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos . The goal was planetary defense -- to see if a potentially hazardous asteroid could be effect",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg",
+        "local_path": "daily/2026-12-13/nasa_2026-12-01_2097b80e.jpg",
+        "extra": {
+          "apod_date": "2026-12-01",
+          "explanation_full": "Explanation: What happens to a small asteroid if you crash something into it? That is what NASA 's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos . The goal was planetary defense -- to see if a potentially hazardous asteroid could be effectively deflected. Humanity learned that, indeed, sometimes it can . To find out more details of what happened, though, ESA launched the Hera mission , which arrived in late October to image the asteroid pair . In the featured Hera image , the larger Didymos looks just like it used to -- but impacted Dimorphos , on the upper left, does not. Close inspection shows that smaller Dimorphos now has a new flattened region roughly the size of a stadium. This region will be closely studied to see how future Earth-defense impactors might be even better designed. Tomorrow's picture: a bell",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+          "credit": "ESA , Hera mission",
+          "alt": "A dark sky shows two rocky asteroids. The larger one on the  lower right has many surface boulders, while the smaller on the the upper left has an unusually flat region on its right side."
+        }
+      },
+      "commentary": "2026-12-01 的每日天文图《Asteroids Didymos and Dimorphos After Impact》：Explanation: What happens 。今日看历史：天文学图常是「数据+艺术加",
+      "cid": "img_nasa:2026-12-01"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "225141",
+        "title": "Piece",
+        "artist": "Unknown",
+        "date": "18th century (?)",
+        "style": "古典艺术",
+        "description": "Metal thread, bobbin lace",
+        "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP16701.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/es/web-large/DP16701.jpg",
+        "local_path": "daily/2026-12-13/met_Piece_07f139a1.jpg",
+        "extra": {
+          "department": "European Sculpture and Decorative Arts",
+          "culture": "",
+          "period": "",
+          "medium": "Metal thread, bobbin lace",
+          "dimensions": "L. 13 1/2 x W. 2 inches (34.3 x 5.1 cm)",
+          "creditLine": "Gift of The United Piece Dye Works, 1936",
+          "tags": []
+        }
+      },
+      "commentary": "《Piece》：Metal thread, bobbin lace、18th century (?)。今日看历史：记住创作年代，想想那一年别处正在发生什么。",
+      "cid": "img_met:225141"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "fg7J6NnebBc",
+        "title": "A collage of rectangular panels featuring abstract brushstrokes, colorful stripes, and bold typography",
+        "artist": "John Jennings",
+        "date": "2017-10-30",
+        "style": "摄影",
+        "description": "A collage of rectangular panels featuring abstract brushstrokes, colorful stripes, and bold typography",
+        "image_url": "https://images.unsplash.com/photo-1509343256512-d77a5cb3791b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MTY4OTA5fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1509343256512-d77a5cb3791b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MTY4OTA5fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "abstract",
+          "color": "#260c0c",
+          "location": "Park City, Utah",
+          "portfolio_url": "https://unsplash.com/@john_jennings",
+          "photo_page_url": "https://unsplash.com/photos/abstract-collage-with-colorful-panels-fg7J6NnebBc?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@john_jennings?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/fg7J6NnebBc/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MTY4OTA5fA",
+          "tags": [],
+          "width": 3583,
+          "height": 2389
+        }
+      },
+      "commentary": "摄影《A collage of rectangular panels featuring abstract brushstrokes, colorful stripes, and bold typography》，关键词",
+      "cid": "img_unsplash:fg7J6NnebBc"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
