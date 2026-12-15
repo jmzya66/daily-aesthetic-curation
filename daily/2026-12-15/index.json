@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-15",
+  "theme": "今日看色彩：留意色温冷暖的对比，以及你第一眼被什么颜色吸引。",
+  "generated_at": "2026-12-15T19:38:56",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "JgOeRuGD_Y4",
+        "title": "aerial photo of brown moutains",
+        "artist": "JOHN TOWNER",
+        "date": "2016-10-24",
+        "style": "摄影",
+        "description": "aerial photo of brown moutains",
+        "image_url": "https://images.unsplash.com/photo-1477346611705-65d1883cee1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MzYzNTMwfA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1477346611705-65d1883cee1e?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MzYzNTMwfA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "nature",
+          "color": "#260c26",
+          "location": "Atlanta, GA",
+          "portfolio_url": "https://unsplash.com/@heytowner",
+          "photo_page_url": "https://unsplash.com/photos/aerial-photo-of-brown-moutains-JgOeRuGD_Y4?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@heytowner?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/JgOeRuGD_Y4/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3MzYzNTMwfA",
+          "tags": [],
+          "width": 7952,
+          "height": 5304
+        }
+      },
+      "commentary": "摄影《aerial photo of brown moutains》，关键词 nature、#260c26。今日看色彩：先说出第一眼抓住你的颜色，再找它的补色躲在哪。",
+      "cid": "img_unsplash:JgOeRuGD_Y4"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "397997",
+        "title": "Studies of Four Horses with Two Horsemen",
+        "artist": "Jörgen Valentin Sonne",
+        "date": "ca. 1848–51 (?)",
+        "style": "古典艺术",
+        "description": "Graphite, watercolor",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP819924.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/dp/web-large/DP819924.jpg",
+        "local_path": "daily/2026-12-15/met_Studies_of_Four_Horses_with_Two_Horsemen_ba4cc8ae.jpg",
+        "extra": {
+          "department": "Drawings and Prints",
+          "culture": "",
+          "period": "",
+          "medium": "Graphite, watercolor",
+          "dimensions": "sheet: 6 7/8 x 9 13/16 in. (17.5 x 25 cm)",
+          "creditLine": "Mary Oenslager Fund, 2011",
+          "tags": [
+            {
+              "term": "Men",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+            },
+            {
+              "term": "Horses",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300250148",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q726"
+            }
+          ]
+        }
+      },
+      "commentary": "《Studies of Four Horses with Two Horsemen》：Graphite, watercolor、ca. 1848–51 (?)。今日看色彩：分一分冷暖：暖色往往往前跑，冷色通常往后退。",
+      "cid": "img_met:397997"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-12-11",
+        "title": "Galaxies in the Furnace",
+        "artist": "Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+        "date": "2026-12-11",
+        "style": "天文",
+        "description": "Explanation: An example of violence on a cosmic scale, enormous lenticular galaxy NGC 1316 lies about 60 million light-years away toward Fornax , the southern constellation of the Furnace. Captured here in exquisite detail by the Nancy Grace Roman Space Telescope , astronomers suspect the giant gala",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg",
+        "local_path": "daily/2026-12-15/nasa_2026-12-11_4044ff09.jpg",
+        "extra": {
+          "apod_date": "2026-12-11",
+          "explanation_full": "Explanation: An example of violence on a cosmic scale, enormous lenticular galaxy NGC 1316 lies about 60 million light-years away toward Fornax , the southern constellation of the Furnace. Captured here in exquisite detail by the Nancy Grace Roman Space Telescope , astronomers suspect the giant galaxy of colliding with smaller neighbor NGC 1317 just above and left of the large galaxy's center, and producing far flung star streams in loops and shells. Light from their close encounter would have reached Earth some 100 million years ago. In the sharp Roman image , the central regions of NGC 1316 and NGC 1317 appear separated by over 100,000 light-years. Complex dust lanes visible within also indicate that NGC 1316 is itself the result of a merger of galaxies in the distant past. Found on the outskirts of the Fornax galaxy cluster , NGC 1316 is known as Fornax A. One of the visually brightest of the Fornax cluster galaxies it is one of the strongest and largest celestial radio sources with radio emission extending well beyond this nearly one degree wide field-of-view. Brighter, foreground stars in the field are marked by Roman's characteristic 12 spike diffraction pattern. Tomorrow's picture: family portrait",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+          "credit": "Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+          "alt": "Two galaxies are merging in this image from Nancy Grace Roman Space Telescope."
+        }
+      },
+      "commentary": "2026-12-11 的每日天文图《Galaxies in the Furnace》：Explanation: An example of。今日看色彩：找画面里最不起眼的那块灰，它常是让颜色不吵架的关键。",
+      "cid": "img_nasa:2026-12-11"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "50192",
+        "title": "Bottle with Rock, Flowers, and Birds",
+        "artist": "Unknown",
+        "date": "17th century",
+        "style": "古典艺术",
+        "description": "Porcelain painted with colored enamels over transparent glaze (Hizen ware; Kakiemon type)",
+        "image_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP220700.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/as/web-large/DP220700.jpg",
+        "local_path": "daily/2026-12-15/met_Bottle_with_Rock_Flowers_and_Birds_41b2651d.jpg",
+        "extra": {
+          "department": "Asian Art",
+          "culture": "Japan",
+          "period": "Edo period (1615–1868)",
+          "medium": "Porcelain painted with colored enamels over transparent glaze (Hizen ware; Kakiemon type)",
+          "dimensions": "H. 11 3/4 in. (29.9 cm); Diam. 6 5/8 in. (16.8 cm)",
+          "creditLine": "The Harry G. C. Packard Collection of Asian Art, Gift of Harry G. C. Packard, and Purchase, Fletcher, Rogers, Harris Brisbane Dick, and Louis V. Bell Funds, Joseph Pulitzer Bequest, and The Annenberg Fund Inc. Gift, 1975",
+          "tags": [
+            {
+              "term": "Birds",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+            },
+            {
+              "term": "Flowers",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+            }
+          ]
+        }
+      },
+      "commentary": "《Bottle with Rock, Flowers, and Birds》：Porcelain painted with col、Japan、Edo period (1615–1868)。今日看色彩：数数全画用了几种颜",
+      "cid": "img_met:50192"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
