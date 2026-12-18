@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-18",
+  "theme": "今日看情绪：闭上眼回想这张图，它让你感到什么？",
+  "generated_at": "2026-12-18T05:34:37",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "T5nXYXCf50I",
+        "title": "a building with wavy lines on it against a blue sky",
+        "artist": "Maarten Deckers",
+        "date": "2017-04-28",
+        "style": "摄影",
+        "description": "a building with wavy lines on it against a blue sky",
+        "image_url": "https://images.unsplash.com/photo-1493397212122-2b85dda8106b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NTcyMDczfA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1493397212122-2b85dda8106b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NTcyMDczfA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "architecture",
+          "color": "#0c73a6",
+          "location": "Leuven, Belgium",
+          "portfolio_url": "https://unsplash.com/@maartendeckers",
+          "photo_page_url": "https://unsplash.com/photos/a-building-with-wavy-lines-on-it-against-a-blue-sky-T5nXYXCf50I?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@maartendeckers?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/T5nXYXCf50I/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NTcyMDczfA",
+          "tags": [],
+          "width": 3857,
+          "height": 2571
+        }
+      },
+      "commentary": "摄影《a building with wavy lines on it against a blue sky》，关键词 architecture、#0c73a6。今日看情绪：如果配一段音乐，你会选什么速度？答案往往就是画",
+      "cid": "img_unsplash:T5nXYXCf50I"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "474628",
+        "title": "Ostrakon",
+        "artist": "Unknown",
+        "date": "7th century",
+        "style": "古典艺术",
+        "description": "Pottery fragment with ink inscription",
+        "image_url": "https://images.metmuseum.org/CRDImages/md/web-large/sf12-180-218s1.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/md/web-large/sf12-180-218s1.jpg",
+        "local_path": "daily/2026-12-18/met_Ostrakon_a5ae01ad.jpg",
+        "extra": {
+          "department": "Medieval Art",
+          "culture": "Coptic",
+          "period": "",
+          "medium": "Pottery fragment with ink inscription",
+          "dimensions": "5 7/16 x 6 13/16 in. (13.8 x 17.3 cm)",
+          "creditLine": "Rogers Fund, 1912",
+          "tags": [
+            {
+              "term": "Documents",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300026030",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q49848"
+            }
+          ]
+        }
+      },
+      "commentary": "《Ostrakon》：Pottery fragment with ink 、Coptic、7th century。今日看情绪：先别分析，记下第一秒的身体反应：是想靠近还是想退开。",
+      "cid": "img_met:474628"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-11-29",
+        "title": "Barnard 68: Dark Molecular Cloud",
+        "artist": "FORS Team , 8.2-meter VLT Antu , ESO",
+        "date": "2026-11-29",
+        "style": "天文",
+        "description": "Explanation: Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg",
+        "local_path": "daily/2026-12-18/nasa_2026-11-29_278d5eb9.jpg",
+        "extra": {
+          "apod_date": "2026-11-29",
+          "explanation_full": "Explanation: Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated place s in the universe. One of the most notable of these dark absorption nebulae is a cloud toward the constellation of the Snake Carrier ( Ophiuchus ) known as Barnard 68 , pictured here . That no stars are visible in the center indicates that Barnard 68 is relatively nearby, with measurements placing it about 500 light-years away and half a light-year across. It is not known exactly how molecular cloud s like Barnard 68 form, but it is known that these clouds are themselves likely places for new stars to form . In fact, Barnard 68 itself has been found likely to collapse and form a new star system. It is possible to look right through the cloud in infrared light. Tomorrow's Picture: open space",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+          "credit": "FORS Team , 8.2-meter VLT Antu , ESO",
+          "alt": "A dark comma-shaped cloud appears in the middle of a dense field of stars. No stars are visible through the center of the cloud."
+        }
+      },
+      "commentary": "2026-11-29 的每日天文图《Barnard 68: Dark Molecular Cloud》：Explanation: Where did all。今日看情绪：给这张图一个情绪词，再找画面里替你作证的那个细节。",
+      "cid": "img_nasa:2026-11-29"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "PhYq704ffdA",
+        "title": "low angle photo of city high rise buildings during daytime",
+        "artist": "Sean Pollock",
+        "date": "2017-02-06",
+        "style": "摄影",
+        "description": "low angle photo of city high rise buildings during daytime",
+        "image_url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NTcyMDczfA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NTcyMDczfA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "architecture",
+          "color": "#d9f3f3",
+          "location": null,
+          "portfolio_url": "https://unsplash.com/@seanpollock",
+          "photo_page_url": "https://unsplash.com/photos/low-angle-photo-of-city-high-rise-buildings-during-daytime-PhYq704ffdA?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@seanpollock?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/PhYq704ffdA/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NTcyMDczfA",
+          "tags": [],
+          "width": 6000,
+          "height": 4000
+        }
+      },
+      "commentary": "摄影《low angle photo of city high rise buildings during daytime》，关键词 architecture、#d9f3f3。今日看情绪：看久一点，留意情绪会不会从最初那",
+      "cid": "img_unsplash:PhYq704ffdA"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
