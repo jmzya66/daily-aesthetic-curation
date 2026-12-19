@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-19",
+  "theme": "今日看细节：找一处容易被忽略的角落，那里藏着作者的签名。",
+  "generated_at": "2026-12-19T05:25:40",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-12-07",
+        "title": "Deep Andromeda",
+        "artist": "Kay Ogetay",
+        "date": "2026-12-07",
+        "style": "天文",
+        "description": "Explanation: What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth -based astronomers because it is the nearest large spiral galaxy . To many, M31 is a familiar sight, with its dark dust lane s, bright yellowish core , and spiral arms traced by clouds of",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg",
+        "local_path": "daily/2026-12-19/nasa_2026-12-07_ce0b0529.jpg",
+        "extra": {
+          "apod_date": "2026-12-07",
+          "explanation_full": "Explanation: What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth -based astronomers because it is the nearest large spiral galaxy . To many, M31 is a familiar sight, with its dark dust lane s, bright yellowish core , and spiral arms traced by clouds of bright blue stars . The featured image of Andromeda may look unfamiliar, though, because it is so deep -- taken over two years and including nearly 250 hours of sky exposure. This carefully processed deep portrait offers strikingly unfamiliar features nearby such as blue and red filaments of glowing ionized oxygen and hydrogen gas. Most of these gas clouds likely lie in the foreground, possibly associated with pervasive interstellar clouds in and around our Milky Way Galaxy . Some of the lighter clouds around the disk, though, likely result from stars actually associated with Andromeda. Tomorrow's Picture: Roman Sees",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+          "credit": "Kay Ogetay",
+          "alt": "A dark starfield covered by a red glow has a spiral galaxy in the center. The exposure is so long, though, that unusual filamentary features are visible around the frame, including some blue stripes to the upper left of the  galaxy center."
+        }
+      },
+      "commentary": "2026-12-07 的每日天文图《Deep Andromeda》：Explanation: What are thos。今日看细节：从画面一角开始看，最暗的角落往往藏着最多的星点。",
+      "cid": "img_nasa:2026-12-07"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "YeUVDKZWSZ4",
+        "title": "a very long line of yellow lines on a black background",
+        "artist": "Rene Böhmer",
+        "date": "2017-12-15",
+        "style": "摄影",
+        "description": "a very long line of yellow lines on a black background",
+        "image_url": "https://images.unsplash.com/photo-1513346940221-6f673d962e97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NjU3OTM1fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1513346940221-6f673d962e97?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NjU3OTM1fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "abstract",
+          "color": "#73400c",
+          "location": "Austria",
+          "portfolio_url": "https://unsplash.com/@qrenep",
+          "photo_page_url": "https://unsplash.com/photos/a-very-long-line-of-yellow-lines-on-a-black-background-YeUVDKZWSZ4?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@qrenep?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/YeUVDKZWSZ4/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NjU3OTM1fA",
+          "tags": [],
+          "width": 4671,
+          "height": 3114
+        }
+      },
+      "commentary": "摄影《a very long line of yellow lines on a black background》，关键词 abstract、#73400c。今日看细节：找一处重复出现的形状，街拍里这种巧合往往等了很久",
+      "cid": "img_unsplash:YeUVDKZWSZ4"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "286905",
+        "title": "Jérusalem, Enceinte du Temple, Vue générale de la face Sud 1",
+        "artist": "Auguste Salzmann",
+        "date": "1854",
+        "style": "古典艺术",
+        "description": "Salted paper print from paper negative",
+        "image_url": "https://images.metmuseum.org/CRDImages/ph/web-large/DP131224.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/ph/web-large/DP131224.jpg",
+        "local_path": "daily/2026-12-19/met_Jérusalem_Enceinte_du_Temple_Vue_générale_de_la_face_Sud_1_483cada3.jpg",
+        "extra": {
+          "department": "Photographs",
+          "culture": "",
+          "period": "",
+          "medium": "Salted paper print from paper negative",
+          "dimensions": "Image: 23 x 31.7 cm (9 1/16 x 12 1/2 in.)\r\nMount: 44.7 x 60.2 cm (17 5/8 x 23 11/16 in.)",
+          "creditLine": "Gilman Collection, Gift of The Howard Gilman Foundation, 2005",
+          "tags": [
+            {
+              "term": "Architecture",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300263552",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q12271"
+            }
+          ]
+        }
+      },
+      "commentary": "《Jérusalem, Enceinte du Temple, Vue générale de la face Sud 1》：Salted paper print from pa、1854。今日看细节：找署名、水印或日期",
+      "cid": "img_met:286905"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-12-19",
+        "title": "Pinhole Panorama Solargraph",
+        "artist": "Anna Milovanova",
+        "date": "2026-12-19",
+        "style": "天文",
+        "description": "Explanation: The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A met",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg",
+        "local_path": "daily/2026-12-19/nasa_2026-12-19_05634d6d.jpg",
+        "extra": {
+          "apod_date": "2026-12-19",
+          "explanation_full": "Explanation: The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun's track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice. The track closest to the horizon is at the solstice that marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice will fall on December 21. Tomorrow's picture: a year of sunsets",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+          "credit": "Anna Milovanova",
+          "alt": "Fisheye projection of allsky solargraph."
+        }
+      },
+      "commentary": "2026-12-19 的每日天文图《Pinhole Panorama Solargraph》：Explanation: The annual dr。今日看细节：挑一个不起眼的亮点想想它离我们有多远，尺度感会改变你看图的方",
+      "cid": "img_nasa:2026-12-19"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
