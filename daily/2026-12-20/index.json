@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-20",
+  "theme": "今日看历史：了解一下作品的创作年代与同时代发生了什么。",
+  "generated_at": "2026-12-20T05:15:38",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "159559",
+        "title": "Dolman",
+        "artist": "Unknown",
+        "date": "ca. 1870",
+        "style": "古典艺术",
+        "description": "wool",
+        "image_url": "https://images.metmuseum.org/CRDImages/ci/web-large/42.207.19_front_CP4.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/ci/web-large/42.207.19_front_CP4.jpg",
+        "local_path": "daily/2026-12-20/met_Dolman_236fabd9.jpg",
+        "extra": {
+          "department": "Costume Institute",
+          "culture": "American",
+          "period": "",
+          "medium": "wool",
+          "dimensions": "",
+          "creditLine": "Brooklyn Museum Costume Collection at The Metropolitan Museum of Art, Gift of the Brooklyn Museum, 2009; Gift of Claire Lorraine Wilson, 1942",
+          "tags": []
+        }
+      },
+      "commentary": "《Dolman》：wool、American、ca. 1870。今日看历史：对比今天的同类题材，哪些做法留下了，哪些悄悄消失了。",
+      "cid": "img_met:159559"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "1755wsQzce8",
+        "title": "person paddle boarding during daytime",
+        "artist": "Tyler Lastovich",
+        "date": "2017-07-11",
+        "style": "摄影",
+        "description": "person paddle boarding during daytime",
+        "image_url": "https://images.unsplash.com/photo-1499796683658-b659bc751db1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NzQzNzMzfA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1499796683658-b659bc751db1?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NzQzNzMzfA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "minimal",
+          "color": "#f3d9d9",
+          "location": "USA",
+          "portfolio_url": "https://unsplash.com/@lastly",
+          "photo_page_url": "https://unsplash.com/photos/person-paddle-boarding-during-daytime-1755wsQzce8?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@lastly?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/1755wsQzce8/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3NzQzNzMzfA",
+          "tags": [],
+          "width": 3938,
+          "height": 2954
+        }
+      },
+      "commentary": "摄影《person paddle boarding during daytime》，关键词 minimal、#f3d9d9。今日看历史：看看照片里的年代线索：衣服、建筑、招牌都在透露拍摄时间。",
+      "cid": "img_unsplash:1755wsQzce8"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-12-17",
+        "title": "Geminids Between Winter Walnut Trees",
+        "artist": "Eder Galway",
+        "date": "2026-12-17",
+        "style": "天文",
+        "description": "Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño , Spain , one day before the peak. It combines almost three hours of t",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
+        "local_path": "daily/2026-12-20/nasa_2026-12-17_1a329712.jpg",
+        "extra": {
+          "apod_date": "2026-12-17",
+          "explanation_full": "Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño , Spain , one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching the Northern Hemisphere 's winter . If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation of Gemini, the Twins , or you might look out for one of the next opportunities . Unusually for meteor showers , the Geminids are caused by dust grains from an asteroid , not by a comet . Asteroid 3200 Phaethon was named after the son of the sun god in Greek mythology, whose wish it was to drive the chariot of the sun for one day, with rather unfortunate results . Gallery: Geminids Meteor Shower of 2026 Tomorrow's picture: twin bursts?",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+          "credit": "Eder Galway",
+          "alt": "Colorful meteors streak the night sky, seemingly coming from the same point, between two bare trees in winter."
+        }
+      },
+      "commentary": "2026-12-17 的每日天文图《Geminids Between Winter Walnut Trees》：Explanation: Do you make a。今日看历史：这是哪台望远镜或哪次任务拍的？工具决定了它",
+      "cid": "img_nasa:2026-12-17"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "700355",
+        "title": "Decorated Roman alphabet",
+        "artist": "Anonymous, French, 15th century",
+        "date": "ca. 1499",
+        "style": "古典艺术",
+        "description": "Woodcut",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP855191.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/dp/web-large/DP855191.jpg",
+        "local_path": "daily/2026-12-20/met_Decorated_Roman_alphabet_f6b28a08.jpg",
+        "extra": {
+          "department": "Drawings and Prints",
+          "culture": "",
+          "period": "",
+          "medium": "Woodcut",
+          "dimensions": "Sheet: 1 5/16 × 1 7/16 in. (3.4 × 3.6 cm)",
+          "creditLine": "Purchase, Anne and Carl Stern Gift, 1959",
+          "tags": [
+            {
+              "term": "Men",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+            }
+          ]
+        }
+      },
+      "commentary": "《Decorated Roman alphabet》：Woodcut、ca. 1499。今日看历史：想想它最初为谁而做、在哪里被看见，用途常比风格更能解释画面。",
+      "cid": "img_met:700355"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
