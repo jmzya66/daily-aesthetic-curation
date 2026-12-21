@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-21",
+  "theme": "今日看构图：注意画面元素的『视觉重量』与『留白节奏』。",
+  "generated_at": "2026-12-21T05:51:59",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "Sc5RKXLBjGg",
+        "title": "low angle photography of gray building at daytime",
+        "artist": "Anders Jildén",
+        "date": "2017-03-08",
+        "style": "摄影",
+        "description": "low angle photography of gray building at daytime",
+        "image_url": "https://images.unsplash.com/photo-1488972685288-c3fd157d7c7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3ODMyMzE0fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1488972685288-c3fd157d7c7a?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3ODMyMzE0fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "architecture",
+          "color": "#8c8c8c",
+          "location": "Stockholm, Sweden",
+          "portfolio_url": "https://unsplash.com/@andersjilden",
+          "photo_page_url": "https://unsplash.com/photos/low-angle-photography-of-gray-building-at-daytime-Sc5RKXLBjGg?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@andersjilden?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/Sc5RKXLBjGg/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3ODMyMzE0fA",
+          "tags": [],
+          "width": 2400,
+          "height": 1600
+        }
+      },
+      "commentary": "摄影《low angle photography of gray building at daytime》，关键词 architecture、#8c8c8c。今日看构图：把画面横竖各切一刀，比一比四条边的重量是不是平衡。",
+      "cid": "img_unsplash:Sc5RKXLBjGg"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-11-28",
+        "title": "Apollo 17 VIP Site Anaglyph",
+        "artist": "Gene Cernan , Apollo 17 , NASA ; Anaglyph by Erik van Meijgaarden",
+        "date": "2026-11-28",
+        "style": "天文",
+        "description": "Explanation: Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be a",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/a17anaglyph_vanMeijgaarden_f.jpg",
+        "local_path": "daily/2026-12-21/nasa_2026-11-28_4564c309.jpg",
+        "extra": {
+          "apod_date": "2026-11-28",
+          "explanation_full": "Explanation: Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV camera, this parking place was also known as the VIP Site. In December of 1972 , Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans orbited overhead . The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt are still the last to walk (or drive) on the Moon . Tomorrow's picture: dark cloud",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
+          "credit": "Gene Cernan , Apollo 17 , NASA ; Anaglyph by Erik van Meijgaarden",
+          "alt": "Lunar rover on the Moon."
+        }
+      },
+      "commentary": "2026-11-28 的每日天文图《Apollo 17 VIP Site Anaglyph》：Explanation: Get out your 。今日看构图：找一条藏起来的对角线，很多安排都压在这条线上。",
+      "cid": "img_nasa:2026-11-28"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "322037",
+        "title": "Cuneiform tablet: fragment of a contract for the purchase of a house",
+        "artist": "Unknown",
+        "date": "ca. 7th–4th century BCE",
+        "style": "古典艺术",
+        "description": "Clay",
+        "image_url": "https://images.metmuseum.org/CRDImages/an/web-large/vs86_11_421.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/an/web-large/vs86_11_421.jpg",
+        "local_path": "daily/2026-12-21/met_Cuneiform_tablet_fragment_of_a_contract_for_the_purchase_of_a_house_a4cc0b37.jpg",
+        "extra": {
+          "department": "Ancient West Asian Art",
+          "culture": "Babylonian or Achaemenid",
+          "period": "Neo-Babylonian or Achaemenid",
+          "medium": "Clay",
+          "dimensions": "5 x 4.9 x 2.4 cm (2 x 1 7/8 x 1 in.)",
+          "creditLine": "Purchase, 1886",
+          "tags": []
+        }
+      },
+      "commentary": "《Cuneiform tablet: fragment of a contract for the purchase of a house》：Clay、Babylonian or Achaemenid、Neo-Babyl",
+      "cid": "img_met:322037"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
