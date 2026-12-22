@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-22",
+  "theme": "今日看色彩：留意色温冷暖的对比，以及你第一眼被什么颜色吸引。",
+  "generated_at": "2026-12-22T06:49:57",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "jN_VbffJHlI",
+        "title": "photo of grey and black ferris wheel during daytime",
+        "artist": "Siyan Ren",
+        "date": "2015-04-11",
+        "style": "摄影",
+        "description": "photo of grey and black ferris wheel during daytime",
+        "image_url": "https://images.unsplash.com/photo-1428765048792-aa4bdde46fea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3OTIyMTkyfA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1428765048792-aa4bdde46fea?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3OTIyMTkyfA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "minimal",
+          "color": "#f3f3f3",
+          "location": "Los Angeles",
+          "portfolio_url": "https://unsplash.com/@siyanren",
+          "photo_page_url": "https://unsplash.com/photos/photo-of-grey-and-black-ferris-wheel-during-daytime-jN_VbffJHlI?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@siyanren?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/jN_VbffJHlI/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk3OTIyMTkyfA",
+          "tags": [],
+          "width": 5001,
+          "height": 2813
+        }
+      },
+      "commentary": "摄影《photo of grey and black ferris wheel during daytime》，关键词 minimal、#f3f3f3。今日看色彩：找画面里最不起眼的那块灰，它常是让颜色不吵架的关键。",
+      "cid": "img_unsplash:jN_VbffJHlI"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-12-14",
+        "title": "Wings of the Seagull Nebula",
+        "artist": "Yaguang Wan",
+        "date": "2026-12-14",
+        "style": "天文",
+        "description": "Explanation: This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula . Dubbed Sh2-296 , these wings are thought to be part of a star-forming collision between a wall ",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+        "local_path": "daily/2026-12-22/nasa_2026-12-14_fa20dd43.jpg",
+        "extra": {
+          "apod_date": "2026-12-14",
+          "explanation_full": "Explanation: This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula . Dubbed Sh2-296 , these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full Moon . They are colored red from the glow of hydrogen gas. These wings were likely caused by an older and now fading shockwave driven by supernova s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller: Thor's Helmet . Tomorrow's picture: chasing the Sun",
+          "permalink": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+          "credit": "Yaguang Wan",
+          "alt": "See Explanation.  Clicking on the picture will download the highest resolution version available."
+        }
+      },
+      "commentary": "2026-12-14 的每日天文图《Wings of the Seagull Nebula》：Explanation: This celestia。今日看色彩：数数全画用了几种颜色，少不一定寡淡，多也不一定热闹。",
+      "cid": "img_nasa:2026-12-14"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "205320",
+        "title": "Bonbonnière",
+        "artist": "Chelsea Porcelain Manufactory",
+        "date": "ca. 1756",
+        "style": "古典艺术",
+        "description": "Soft-paste porcelain",
+        "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-470-095.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/es/web-large/DP-470-095.jpg",
+        "local_path": "daily/2026-12-22/met_Bonbonnière_ab392662.jpg",
+        "extra": {
+          "department": "European Sculpture and Decorative Arts",
+          "culture": "",
+          "period": "",
+          "medium": "Soft-paste porcelain",
+          "dimensions": "Overall: 1 7/8 × 2 1/4 in. (4.8 × 5.7 cm)",
+          "creditLine": "Gift of Irwin Untermyer, 1971",
+          "tags": [
+            {
+              "term": "Birds",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+            }
+          ]
+        }
+      },
+      "commentary": "《Bonbonnière》：Soft-paste porcelain、ca. 1756。今日看色彩：先说出第一眼抓住你的颜色，再找它的补色躲在哪。",
+      "cid": "img_met:205320"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "460463",
+        "title": "Chandelier",
+        "artist": "Unknown",
+        "date": "early 18th century",
+        "style": "古典艺术",
+        "description": "Brass",
+        "image_url": "https://images.metmuseum.org/CRDImages/rl/web-large/SLP1445-1.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/rl/web-large/SLP1445-1.jpg",
+        "local_path": "daily/2026-12-22/met_Chandelier_cddc3b86.jpg",
+        "extra": {
+          "department": "Robert Lehman Collection",
+          "culture": "Netherlandish",
+          "period": "",
+          "medium": "Brass",
+          "dimensions": "H. 99 cm, L. of the long branches 40.5 cm",
+          "creditLine": "Robert Lehman Collection, 1975",
+          "tags": []
+        }
+      },
+      "commentary": "《Chandelier》：Brass、Netherlandish、early 18th century。今日看色彩：分一分冷暖：暖色往往往前跑，冷色通常往后退。",
+      "cid": "img_met:460463"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
