@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-25",
+  "theme": "今日看情绪：闭上眼回想这张图，它让你感到什么？",
+  "generated_at": "2026-12-25T06:23:04",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "479941",
+        "title": "Textile sample",
+        "artist": "Unknown Designer",
+        "date": "ca. 1900",
+        "style": "古典艺术",
+        "description": "Silk",
+        "image_url": "https://images.metmuseum.org/CRDImages/ma/web-large/DP10585.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/ma/web-large/DP10585.jpg",
+        "local_path": "daily/2026-12-25/met_Textile_sample_b33b4f19.jpg",
+        "extra": {
+          "department": "Modern and Contemporary Art",
+          "culture": "",
+          "period": "",
+          "medium": "Silk",
+          "dimensions": "5 1/4 × 8 3/8 in. (13.3 × 21.3 cm)",
+          "creditLine": "Rogers Fund, 1908",
+          "tags": [
+            {
+              "term": "Flowers",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+            }
+          ]
+        }
+      },
+      "commentary": "《Textile sample》：Silk、ca. 1900。今日看情绪：给这张图一个情绪词，再找画面里替你作证的那个细节。",
+      "cid": "img_met:479941"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "29w9FiMWSr8",
+        "title": "A window with a metal grate covered in green ivy on a white wall",
+        "artist": "Ben Neale",
+        "date": "2017-04-24",
+        "style": "摄影",
+        "description": "A window with a metal grate covered in green ivy on a white wall",
+        "image_url": "https://images.unsplash.com/photo-1492999104346-cabaa757be8f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4MTc5Nzc5fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1492999104346-cabaa757be8f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4MTc5Nzc5fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "minimal",
+          "color": "#f3f3f3",
+          "location": "Adelaide, South Australia",
+          "portfolio_url": "https://unsplash.com/@ben_neale",
+          "photo_page_url": "https://unsplash.com/photos/window-with-ivy-on-white-wall-29w9FiMWSr8?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@ben_neale?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/29w9FiMWSr8/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4MTc5Nzc5fA",
+          "tags": [],
+          "width": 3584,
+          "height": 2389
+        }
+      },
+      "commentary": "摄影《A window with a metal grate covered in green ivy on a white wall》，关键词 minimal、#f3f3f3。今日看情绪：看久一点，留意情绪会不会从最初",
+      "cid": "img_unsplash:29w9FiMWSr8"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "nvzvOPQW0gc",
+        "title": "white wooden table near brown chair",
+        "artist": "Bench Accounting",
+        "date": "2015-12-04",
+        "style": "摄影",
+        "description": "white wooden table near brown chair",
+        "image_url": "https://images.unsplash.com/photo-1449247709967-d4461a6a6103?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4MTc5Nzc5fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1449247709967-d4461a6a6103?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4MTc5Nzc5fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "minimal",
+          "color": "#f3f3f3",
+          "location": "United States",
+          "portfolio_url": "https://unsplash.com/@benchaccounting",
+          "photo_page_url": "https://unsplash.com/photos/white-wooden-table-near-brown-chair-nvzvOPQW0gc?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@benchaccounting?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/nvzvOPQW0gc/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4MTc5Nzc5fA",
+          "tags": [],
+          "width": 3500,
+          "height": 2333
+        }
+      },
+      "commentary": "摄影《white wooden table near brown chair》，关键词 minimal、#f3f3f3。今日看情绪：如果配一段音乐，你会选什么速度？答案往往就是画面的节奏。",
+      "cid": "img_unsplash:nvzvOPQW0gc"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
