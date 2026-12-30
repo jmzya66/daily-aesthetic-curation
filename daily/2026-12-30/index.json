@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-30",
+  "theme": "今日看光影：想象光源方向，思考艺术家如何『用暗托亮』。",
+  "generated_at": "2026-12-30T06:46:13",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "eOpewngf68w",
+        "title": "blue and brown steel bridge",
+        "artist": "Tim Swaan",
+        "date": "2015-11-17",
+        "style": "摄影",
+        "description": "blue and brown steel bridge",
+        "image_url": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4NjEzMTY4fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4NjEzMTY4fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "nature",
+          "color": "#26260c",
+          "location": "Breda, The Netherlands",
+          "portfolio_url": "https://unsplash.com/@timswaanphotography",
+          "photo_page_url": "https://unsplash.com/photos/blue-and-brown-steel-bridge-eOpewngf68w?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@timswaanphotography?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/eOpewngf68w/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4NjEzMTY4fA",
+          "tags": [],
+          "width": 5472,
+          "height": 3648
+        }
+      },
+      "commentary": "摄影《blue and brown steel bridge》，关键词 nature、#26260c。今日看光影：先猜光源在画面外的哪个方向，再看影子对不对得上。",
+      "cid": "img_unsplash:eOpewngf68w"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "59590",
+        "title": "Harness Fitting with Zoomorphic Motif",
+        "artist": "Unknown",
+        "date": "3rd century BCE",
+        "style": "古典艺术",
+        "description": "Gilded bronze",
+        "image_url": "https://images.metmuseum.org/CRDImages/as/web-large/DP-47535-001.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/as/web-large/DP-47535-001.jpg",
+        "local_path": "daily/2026-12-30/met_Harness_Fitting_with_Zoomorphic_Motif_3cc20703.jpg",
+        "extra": {
+          "department": "Asian Art",
+          "culture": "North China",
+          "period": "",
+          "medium": "Gilded bronze",
+          "dimensions": "H. 1 in. (2.5 cm); Diam. 1 in. (2.5 cm)",
+          "creditLine": "Gift of Mr. and Mrs. Eugene V. Thaw, 2002",
+          "tags": []
+        }
+      },
+      "commentary": "《Harness Fitting with Zoomorphic Motif》：Gilded bronze、North China、3rd century BCE。今日看光影：留意最暗的地方：暗不是没画，是用来把亮处托起",
+      "cid": "img_met:59590"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-12-23",
+        "title": "The Missing Corpse in SNR G156.2+5.7",
+        "artist": "Kalecgos He , Moqi Wang , and Venturing into the Stars",
+        "date": "2026-12-23",
+        "style": "天文",
+        "description": "Explanation: What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio . When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate r",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/snr_g1562_57_original.png",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/snr_g1562_57_original.png",
+        "local_path": "daily/2026-12-30/nasa_2026-12-23_5506dbeb.jpg",
+        "extra": {
+          "apod_date": "2026-12-23",
+          "explanation_full": "Explanation: What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio . When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s visible-light image of SNR G156.2+5.7 required over 100 hours of exposure. Glowing hydrogen creates the red asymmetric bubble, while wisps of ionized oxygen are seen in blue. This SNR’s unusually faint radio signature suggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it was discovered by ROSAT in X-rays . Massive stars have powerful winds that carve out bubbles in interstellar material, like the proposed cavity. Such a star would have exploded in a core-collapse supernova , leaving behind a neutron star or black hole . Neither has been found. Was the central object expelled ? Does this mean SNR G156.2+5.7 comes from a different type of supernova ? Or is there a missing, faint corpse lurking in its center? Important Note: This APOD has been updated to correctly attribute this work to Kalecgos He , Moqi Wang , and Venturing into the Stars . Tomorrow's picture: lit up like a tree",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+          "credit": "Kalecgos He , Moqi Wang , and Venturing into the Stars",
+          "alt": "Clumps of interstellar gas and dust occupy most of the image. The supernova remnant is centered and behind some clumps of dust and gas, looking like an asymmetric bubble."
+        }
+      },
+      "commentary": "2026-12-23 的每日天文图《The Missing Corpse in SNR G156.2+5.7》：Explanation: What is at th。今日看光影：找一处渐变最慢的过渡，那里藏着作者对材质的",
+      "cid": "img_nasa:2026-12-23"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "buF62ewDLcQ",
+        "title": "low-angle photography of green leaf trees at daytime",
+        "artist": "Jason Ortego",
+        "date": "2015-01-08",
+        "style": "摄影",
+        "description": "low-angle photography of green leaf trees at daytime",
+        "image_url": "https://images.unsplash.com/photo-1420745981456-b95fe23f5753?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4NjEzMTY4fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1420745981456-b95fe23f5753?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4NjEzMTY4fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "nature",
+          "color": "#262626",
+          "location": "San Francisco, CA",
+          "portfolio_url": "https://unsplash.com/@jasonortego",
+          "photo_page_url": "https://unsplash.com/photos/low-angle-photography-of-green-leaf-trees-at-daytime-buF62ewDLcQ?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@jasonortego?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/buF62ewDLcQ/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4NjEzMTY4fA",
+          "tags": [],
+          "width": 5472,
+          "height": 3648
+        }
+      },
+      "commentary": "摄影《low-angle photography of green leaf trees at daytime》，关键词 nature、#262626。今日看光影：比一比最亮与最暗的差距，反差越大，情绪通常越紧。",
+      "cid": "img_unsplash:buF62ewDLcQ"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
