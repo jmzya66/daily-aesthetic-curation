@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-31",
+  "theme": "今日看质感：试试观察『笔触』『材质』『颗粒感』。",
+  "generated_at": "2026-12-31T06:44:53",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "sf_1ZDA1YFw",
+        "title": "riped banana on pink surface",
+        "artist": "Mike Dorner",
+        "date": "2016-12-10",
+        "style": "摄影",
+        "description": "riped banana on pink surface",
+        "image_url": "https://images.unsplash.com/photo-1481349518771-20055b2a7b24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4Njk5NDg4fA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1481349518771-20055b2a7b24?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4Njk5NDg4fA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "minimal",
+          "color": "#f3c0c0",
+          "location": "Portland, OR",
+          "portfolio_url": "https://unsplash.com/@dorner",
+          "photo_page_url": "https://unsplash.com/photos/riped-banana-on-pink-surface-sf_1ZDA1YFw?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@dorner?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/sf_1ZDA1YFw/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4Njk5NDg4fA",
+          "tags": [],
+          "width": 5827,
+          "height": 3602
+        }
+      },
+      "commentary": "摄影《riped banana on pink surface》，关键词 minimal、#f3c0c0。今日看质感：找一处边缘：是刻意虚化还是干脆利落，摄影师在控制你往哪看。",
+      "cid": "img_unsplash:sf_1ZDA1YFw"
+    },
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-12-11",
+        "title": "Galaxies in the Furnace",
+        "artist": "Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+        "date": "2026-12-11",
+        "style": "天文",
+        "description": "Explanation: An example of violence on a cosmic scale, enormous lenticular galaxy NGC 1316 lies about 60 million light-years away toward Fornax , the southern constellation of the Furnace. Captured here in exquisite detail by the Nancy Grace Roman Space Telescope , astronomers suspect the giant gala",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg",
+        "local_path": "daily/2026-12-31/nasa_2026-12-11_4044ff09.jpg",
+        "extra": {
+          "apod_date": "2026-12-11",
+          "explanation_full": "Explanation: An example of violence on a cosmic scale, enormous lenticular galaxy NGC 1316 lies about 60 million light-years away toward Fornax , the southern constellation of the Furnace. Captured here in exquisite detail by the Nancy Grace Roman Space Telescope , astronomers suspect the giant galaxy of colliding with smaller neighbor NGC 1317 just above and left of the large galaxy's center, and producing far flung star streams in loops and shells. Light from their close encounter would have reached Earth some 100 million years ago. In the sharp Roman image , the central regions of NGC 1316 and NGC 1317 appear separated by over 100,000 light-years. Complex dust lanes visible within also indicate that NGC 1316 is itself the result of a merger of galaxies in the distant past. Found on the outskirts of the Fornax galaxy cluster , NGC 1316 is known as Fornax A. One of the visually brightest of the Fornax cluster galaxies it is one of the strongest and largest celestial radio sources with radio emission extending well beyond this nearly one degree wide field-of-view. Brighter, foreground stars in the field are marked by Roman's characteristic 12 spike diffraction pattern. Tomorrow's picture: family portrait",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+          "credit": "Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
+          "alt": "Two galaxies are merging in this image from Nancy Grace Roman Space Telescope."
+        }
+      },
+      "commentary": "2026-12-11 的每日天文图《Galaxies in the Furnace》：Explanation: An example of。今日看质感：想象光走过很长的距离才到这里，画面里的颗粒感其实是时间的痕迹。",
+      "cid": "img_nasa:2026-12-11"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "664909",
+        "title": "Diverses Pieces de Serruriers, page 9 (recto)",
+        "artist": "Jean Berain",
+        "date": "ca. 1663",
+        "style": "古典艺术",
+        "description": "Engraving",
+        "image_url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP703514.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/dp/web-large/DP703514.jpg",
+        "local_path": "daily/2026-12-31/met_Diverses_Pieces_de_Serruriers_page_9_recto__d2ab8fdb.jpg",
+        "extra": {
+          "department": "Drawings and Prints",
+          "culture": "",
+          "period": "",
+          "medium": "Engraving",
+          "dimensions": "Sheet: 10 13/16 × 7 5/16 in. (27.5 × 18.5 cm)\r\nPlate: 6 11/16 × 4 3/4 in. (17 × 12 cm)",
+          "creditLine": "Purchase, Daniel Ergmann Gift, 2014",
+          "tags": [
+            {
+              "term": "Birds",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300266506",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q5113"
+            },
+            {
+              "term": "Ornament",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300164595",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q335261"
+            }
+          ]
+        }
+      },
+      "commentary": "《Diverses Pieces de Serruriers, page 9 (recto)》：Engraving、ca. 1663。今日看质感：留意颗粒与纹理，它们是让平面显得可信的小证据。",
+      "cid": "img_met:664909"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "552516",
+        "title": "String of cowrie shells",
+        "artist": "Unknown",
+        "date": "ca. 1080–343 BCE",
+        "style": "古典艺术",
+        "description": "Cowrie shell",
+        "image_url": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-31_3_113j_EGDP034963.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-31_3_113j_EGDP034963.jpg",
+        "local_path": "daily/2026-12-31/met_String_of_cowrie_shells_d39f474f.jpg",
+        "extra": {
+          "department": "Egyptian Art",
+          "culture": "",
+          "period": "Third Intermediate Period–Late Period",
+          "medium": "Cowrie shell",
+          "dimensions": "L 29 cm (11 7/16 in.)",
+          "creditLine": "Rogers Fund, 1931",
+          "tags": []
+        }
+      },
+      "commentary": "《String of cowrie shells》：Cowrie shell、Third Intermediate Period–、ca. 1080–343 BCE。今日看质感：放大看局部的笔触、颗粒或像素，那里比整体更",
+      "cid": "img_met:552516"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
