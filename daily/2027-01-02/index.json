@@ -1,0 +1,94 @@
+{
+  "date": "2027-01-02",
+  "theme": "今日看细节：找一处容易被忽略的角落，那里藏着作者的签名。",
+  "generated_at": "2027-01-02T06:42:16",
+  "pushed": true,
+  "items": [
+    {
+      "artwork": {
+        "source": "nasa",
+        "source_id": "2026-12-27",
+        "title": "Geminid Meteors over the Mangyu Waterfall",
+        "artist": "Luo Hongyang",
+        "date": "2026-12-27",
+        "style": "天文",
+        "description": "Explanation: Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mang",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
+        "image_url_large": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
+        "local_path": "daily/2027-01-02/nasa_2026-12-27_2cafe1c5.jpg",
+        "extra": {
+          "apod_date": "2026-12-27",
+          "explanation_full": "Explanation: Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province , China . The constellation of Orion is visible on the lower left, while the faint band of our Milky Way galaxy runs across the vista from left to right. These streaks can all be traced back to a point on the sky called the radiant toward the bright stars Pollux and Castor near the center of the top of the image center. The Geminid meteors started as sand sized bits expelled from asteroid 3200 Phaethon during its elliptical orbit through the inner Solar System . APOD Submissions Gallery: Geminids 2026 Jigsaw Challenge: Astronomy Puzzle of the Day Tomorrow's picture: let me see your halo",
+          "permalink": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+          "credit": "Luo Hongyang",
+          "alt": "See Explanation. Moving the cursor over the image will bring up an annotated version. Clicking on the image will bring up the highest resolution version available."
+        }
+      },
+      "commentary": "2026-12-27 的每日天文图《Geminid Meteors over the Mangyu Waterfall》：Explanation: Meteors have 。今日看细节：找一处重复出现的结构，比如旋臂或",
+      "cid": "img_nasa:2026-12-27"
+    },
+    {
+      "artwork": {
+        "source": "met",
+        "source_id": "548275",
+        "title": "Head Amulet",
+        "artist": "Unknown",
+        "date": "664–332 BCE",
+        "style": "古典艺术",
+        "description": "Blue faience",
+        "image_url": "https://images.metmuseum.org/CRDImages/eg/web-large/62417.jpg",
+        "image_url_large": "https://images.metmuseum.org/CRDImages/eg/web-large/62417.jpg",
+        "local_path": "daily/2027-01-02/met_Head_Amulet_d68a801b.jpg",
+        "extra": {
+          "department": "Egyptian Art",
+          "culture": "",
+          "period": "Late Period",
+          "medium": "Blue faience",
+          "dimensions": "L. 1.5 cm (9/16 in.)",
+          "creditLine": "Rogers Fund, 1925",
+          "tags": [
+            {
+              "term": "Heads",
+              "AAT_URL": "http://vocab.getty.edu/page/aat/300375054",
+              "Wikidata_URL": "https://www.wikidata.org/wiki/Q3409626"
+            }
+          ]
+        }
+      },
+      "commentary": "《Head Amulet》：Blue faience、Late Period、664–332 BCE。今日看细节：找署名、水印或日期这类小字，它们放在哪儿也是构图的一部分。",
+      "cid": "img_met:548275"
+    },
+    {
+      "artwork": {
+        "source": "unsplash",
+        "source_id": "TFyi0QOx08c",
+        "title": "misty pine forest on hillside",
+        "artist": "Jay Mantri",
+        "date": "2014-12-08",
+        "style": "摄影",
+        "description": "misty pine forest on hillside",
+        "image_url": "https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4ODcyMTMwfA&ixlib=rb-4.1.0&q=80&w=1080",
+        "image_url_large": "https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4ODcyMTMwfA&ixlib=rb-4.1.0&q=85",
+        "local_path": "",
+        "extra": {
+          "delivery": "hotlink",
+          "query": "nature",
+          "color": "#f3f3f3",
+          "location": null,
+          "portfolio_url": "https://unsplash.com/@jaymantri",
+          "photo_page_url": "https://unsplash.com/photos/misty-pine-forest-on-hillside-TFyi0QOx08c?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "photographer_url": "https://unsplash.com/@jaymantri?utm_source=daily_aesthetic_curation&utm_medium=referral",
+          "download_location": "https://api.unsplash.com/photos/TFyi0QOx08c/download?ixid=M3wxMTI2NDM4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk4ODcyMTMwfA",
+          "tags": [],
+          "width": 2200,
+          "height": 1467
+        }
+      },
+      "commentary": "摄影《misty pine forest on hillside》，关键词 nature、#f3f3f3。今日看细节：挑一个你觉得「拍到了也没用」的东西，想想它为什么被留下。",
+      "cid": "img_unsplash:TFyi0QOx08c"
+    }
+  ],
+  "push_results": {
+    "email": true
+  }
+}
